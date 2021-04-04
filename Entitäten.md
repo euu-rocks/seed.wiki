@@ -1,3 +1,7 @@
+* [Einleitung](#einleitung)
+* [Entität erstellen](#entität-erstellen)
+* Entität bearbeiten
+
 ## Einleitung
 
 Entitäten sind Datenobjekte, die in einer **Datenbank-Tabelle** gespeichert werden. Sie stehen zusätzlich als generierte **Java-Klassen** zur Verfügung, um sie in Funktionen, Callback-Funktionen oder Jobs über die API anzusprechen. Der Zugriff auf Entitäten kann über eine rollenbasierte Rechteverwaltung eingeschränkt werden.
@@ -14,13 +18,18 @@ Unter dem Menüpunkt Administration / Entitäten wird über die Schaltfläche **
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/create_entity.png]]
 
-Im anschließenden Dialog muß ein **Name** für die Entität gewählt werden. Zusätzlich kann durch die Option **automatisches Formaular** ein Formular zur Anzeige und Bearbeitung erzeugt werden.
+Im anschließenden Dialog muß ein **Name** für die Entität gewählt werden. Zusätzlich kann durch die Option **automatisches Formaular** ein Formular zur Anzeige und Bearbeitung der Entität erzeugt werden.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_create_dialog.png]]
 
-Über die Schaltfläche **Neues Feld** werden neue Felder angelegt. Über die Schaltfläche **Speichern** wird die Entität erzeugt.
+Über die Schaltfläche **Neues Feld** werden neue Felder angelegt. 
+Nachdem alle Felder angelegt wurden wird die Entität über die Schaltfläche **Speichern** gespeichert.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_edit.png]]
+
+## Entität bearbeiten ##
+
+Der **Name** bezeichnet den eindeutigen Namen der Entitiät.
 
 ## Felder ##
 
