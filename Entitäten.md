@@ -7,7 +7,7 @@
 
 Entitäten sind Datenobjekte, die in einer **Datenbank-Tabelle** gespeichert werden. Sie stehen zusätzlich als generierte **Java-Klassen** zur Verfügung, um sie in Funktionen, Callback-Funktionen oder Jobs über die API anzusprechen. Der Zugriff auf Entitäten kann über eine rollenbasierte Rechteverwaltung eingeschränkt werden.
 
-Entitäten bestehen aus Feldern verschiedener Datentypen, die wiederum Feldgruppen zugeordnet werden können. Für jedes Feld können beliebiege Einschränkungen bezüglich Sicht- und Editierbarkeit definiert werden. 
+Entitäten bestehen aus [Feldern](#felder) verschiedener Datentypen, die wiederum Feldgruppen zugeordnet werden können. Für jedes Feld können beliebiege Einschränkungen bezüglich Sicht- und Editierbarkeit definiert werden. 
 
 Entitäten können über ein Statusmodell verfügen. Statusmodelle bestehen aus einer Menge von Status und Statusübergängen zwischen diesen. Statusübergänge können benutzerdefinierte Aktionen auslösen. 
 
@@ -55,5 +55,13 @@ Ein Feld kann einer **Feldgruppe** angehören. Feldgruppen werden z.B. zum Grupp
 Der **Datentyp** definiert den Datentyp der Datenbank-Tabellenspalte und der Objektvariablen in der generierten Java-Klasse.
 
 Die **Länge** definiert die Größe der Datenbank-Tabellenspalte. Wenn kein Wert angegeben wird, verwendet das System einen Standardwert.
+
+### Optionen ###
+
+Ein **Pflichtfeld** bezeichnet ein Feld, das ausgefüllt werden muß. Die entsprechende Datenbank-Tabellenspalte ist als NOT NULL definert.
+
+In einem **eindeutigen** Feld müssen die Werte einer Spalte über alle Objekte einer Entität eindeutig sein. Die Datenbank-Tabellenspalte hat ein UNIQUE KEY constraint.
+
+Für **indexierte** Felder wird ein Datenbank-Index für die Tabellenspalte erzeugt. Ein Index ermöglicht eine beschleunigte Suche.
 
 ### Datentypen ###
