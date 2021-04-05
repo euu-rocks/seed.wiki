@@ -1,6 +1,7 @@
 * [Einleitung](#einleitung)
 * [Entität erstellen](#entität-erstellen)
-* Entität bearbeiten
+* [Entität bearbeiten](#entität-bearbeiten)
+* [Felder](#felder)
 
 ## Einleitung
 
@@ -25,12 +26,34 @@ Im anschließenden Dialog muß ein **Name** für die Entität gewählt werden. Z
 Über die Schaltfläche **Neues Feld** werden neue Felder angelegt. 
 Nachdem alle Felder angelegt wurden wird die Entität über die Schaltfläche **Speichern** gespeichert.
 
-[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_edit.png]]
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_created.png]]
 
 ## Entität bearbeiten ##
 
-Der **Name** bezeichnet den eindeutigen Namen der Entitiät.
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_head.png]]
+
+Der **Name** bezeichnet den eindeutigen Namen der Entitiät. Bestimmte Buchstaben wie z.B. Sonderzeichen dürfen nicht Bestansteil eines Tabellennamens sein. Intern wird deshalb ein gefilteter Name verwendet, der als Tooltip über dem Namen angezeigt wird.\
+\
+Der **Identifizierer** bezeichnet ein Muster, das zur Darstellung der Entität z.B. in Referenzfeldern dient. Feldnamen werden dabei in geschweifte Klammern gesetzt. Wenn kein Identifizierer angegeben wird, verwendet das System einen aus dem Entitätsnamen und dem ersten Autonum- oder Textfeld-Namen\
+\
+**Basiert auf** bezeichnet die generische Entität, wenn vorhanden. Eine generische Entität ist eine Musterentität, auf der diese Entität basiert.\
+\
+Der **Tabellenname** bezeichnet den Namen der Datenbank-Tabelle. Wenn kein Tabellenname angegeben wird, verwendet das Sytem einen aus dem Namen hergeleiteten Tabellennamen.
 
 ## Felder ##
+
+Entitäten-Felder entsprechen Spalten in einer Datenbank-Tabelle und Objektvariablen in der generierten Java-Klasse.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_fields.png]]
+
+Der **Feldname** bezeichnet den eindeutigen Namen des Feldes. Bestimmte Buchstaben wie z.B. Sonderzeichen dürfen nicht Bestansteil einer Tabellenspalte sein. Intern wird deshalb ein gefilteter Name verwendet, der als Tooltip über dem Feldnamen angezeigt wird.
+
+Der **Spaltenname** bezeichnet den Namen der Datenbank-Tabellenspalte. Wenn kein Spaltenname angegeben wird, verwendet das Sytem einen aus dem Feldnamen hergeleiteten Spaltennamen.
+
+Ein Feld kann einer **Feldgruppe** angehören. Feldgruppen werden z.B. zum Gruppieren von Feldern in automatischen Layouts verwendet.
+
+Der **Datentyp** definiert den Datentyp der Datenbank-Tabellenspalte und der Objektvariablen in der generierten Java-Klasse.
+
+Die **Länge** definiert die Größe der Datenbank-Tabellenspalte. Wenn kein Wert angegeben wird, verwendet das System einen Standardwert.
 
 ### Datentypen ###
