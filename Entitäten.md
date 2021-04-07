@@ -2,6 +2,7 @@
 * [Entität erstellen](#entität-erstellen)
 * [Entität bearbeiten](#entität-bearbeiten)
 * [Felder](#felder)
+* [Funktionen](#funktionen)
 
 ## Einleitung
 
@@ -87,5 +88,20 @@ Seed unterstützt alle Datentypen, die auch in Liquibase unterstützt werden.
 | Text (lang)         | String     | CLOB              | text              |
 
 
+## Funktionen ##
+
+Funktionen sind zusätzliche, benutzerdefinierte Methoden in der generierten Java-Klasse der Entität. Sie können in anderen Funktionen, Callback-Funktionen und Jobs verwendet werden. 
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_functions.png]]
+
+Durch Anklicken von **Quelltext bearbeiten...** öffnet sich ein Dialog zur Eingabe des Quelltexts der Methode. Der Rückgabetyp und der Inhalt der Methode können beliebig verändert werden. Package imports sind oberhalb der Methode möglich.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_function_code.png]]
+
+Durch **Kompilieren** kann der Quellcode testweise kompiliert werden. Treten dabei Fehler auf, werden diese im unteren Teil des Fensters angezeigt.
+
+Durch **Änderungen verwerfen** werden alle Änderung am Quelltext seit dem Öffnen des Dialogs rückgängig gemacht.
+
+Durch **Übernehmen** werden die Änderungen übernommen und der Dialog geschlossen. Vorher wird der Quelltext testweise kompiliert. Treten dabei Fehler auf, wird der Dialog nicht geschlossen.
 
 
