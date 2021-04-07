@@ -7,7 +7,7 @@
 
 Entitäten sind Datenobjekte, die in einer **Datenbank-Tabelle** gespeichert werden. Sie stehen zusätzlich als generierte **Java-Klassen** zur Verfügung, um sie in Funktionen, Callback-Funktionen oder Jobs über die API anzusprechen. Der Zugriff auf Entitäten kann über eine rollenbasierte Rechteverwaltung eingeschränkt werden.
 
-Entitäten bestehen aus [Feldern](#felder) verschiedener Datentypen, die wiederum Feldgruppen zugeordnet werden können. Für jedes Feld können beliebiege Einschränkungen bezüglich Sicht- und Editierbarkeit definiert werden. 
+Entitäten bestehen aus [Feldern](#felder) verschiedener [Datentypen](#datentypen), die wiederum Feldgruppen zugeordnet werden können. Für jedes Feld können beliebiege Einschränkungen bezüglich Sicht- und Editierbarkeit definiert werden. 
 
 Entitäten können über ein Statusmodell verfügen. Statusmodelle bestehen aus einer Menge von Status und Statusübergängen zwischen diesen. Statusübergänge können benutzerdefinierte Aktionen auslösen. 
 
@@ -64,4 +64,28 @@ In einem **eindeutigen** Feld müssen die Werte einer Spalte über alle Objekte 
 
 Für **indexierte** Felder wird ein Datenbank-Index für die Tabellenspalte erzeugt. Ein Index ermöglicht eine beschleunigte Suche.
 
+**Berechnete** Felder stellen selbst keine Tabellenspalte dar, sondern werden über eine Berechnungsformel erzeugt. Eine Berechnungsformel ist ein SQL-Fragment, in dem Felder der Entität verwendet werden können.
+
 ### Datentypen ###
+
+Seed unterstützt alle Datentypen, die auch in Liquibase unterstützt werden.
+
+| Datentyp            | Java-Typ   | Liquibase-Typ     | DB-Typ (postgres) |
+|---------------------|------------|-------------------|-------------------|
+| Automatische Nummer | String     | VARCHAR           | varchar           |
+| Bild                | byte[]     | BLOB              | bytea             |
+| Ja / Nein           | boolean    | BOOLEAN           | boolean NOT NULL  |
+| Datum               | Date       | DATE              | date              |
+| Datum & Zeit        | Date       | DATETIME          | timestamp         |
+| Dezimalzahl         | BigDecimal | DECIMAL           | numeric           |
+| Gleitkommazahl      | Double     | DOUBLE            | double precision  |
+| Datei               | FileObject | BIGINT            | bigint            |
+| Ganzzahl            | Integer    | INT               | integer           |
+| Ganzzahl (lang)     | Long       | BIGINT            | bigint            |
+| Referenz            | Object     | BIGINT            | bigint            |
+| Text                | String     | VARCHAR           | varchar           |
+| Text (lang)         | String     | CLOB              | text              |
+
+
+
+
