@@ -6,10 +6,11 @@
 * [Funktionen](#funktionen)
 * [Callback-Funktionen](#callback-funktionen)
 * [Statutsmodell](#statusmodell)
+* [Berechtigungen](#berechtigungen)
 
 ## Einleitung
 
-Entitäten sind Datenobjekte, die in einer **Datenbank-Tabelle** gespeichert werden. Sie stehen zusätzlich als generierte **Java-Klassen** zur Verfügung, um sie in [Funktionen](#funktionen), [Callback-Funktionen](#callback-funktionen) und Jobs über die API anzusprechen. Der Zugriff auf Entitäten kann über eine rollenbasierte Rechteverwaltung eingeschränkt werden.
+Entitäten sind Datenobjekte, die in einer **Datenbank-Tabelle** gespeichert werden. Sie stehen zusätzlich als generierte **Java-Klassen** zur Verfügung, um sie in [Funktionen](#funktionen), [Callback-Funktionen](#callback-funktionen) und Jobs über die API anzusprechen. Der [Zugriff](#berechtigungen) auf Entitäten kann über eine rollenbasierte Rechteverwaltung eingeschränkt werden.
 
 Entitäten bestehen aus [Feldern](#felder) verschiedener [Datentypen](#datentypen), denen [Feldgruppen](#feldgruppen) zugeordnet werden können. Für jedes Feld können beliebiege Einschränkungen bezüglich Sicht- und Editierbarkeit definiert werden. 
 
@@ -148,7 +149,7 @@ Durch **Übernehmen** werden die Änderungen übernommen und der Dialog geschlos
 | nach Löschen | Aufruf nach 'DELETE' der Entität. Die Entität existiert nun nicht mehr in der DB.|
 | bei Benutzeraktion | Aufruf durch eine Formular-Aktion oder durch REST-Service.|
 
-Alle Ereignisse, die vor und nach einem Ereignis ausgeführt werden, verwenden zusammen mit der eigentlichern Aktion die gleiche Transaktion. Das bedeutet, dass das die Aktion durch eine Exception in der vor dem Ereignis aufgerufenen Callback-Funktion oder in der nach dem Ereignis aufgerufenen Callback-Funktion abgebrochen, d.h. rückgängig gemacht wird.
+Alle Ereignisse, die vor und nach einer Aktion ausgeführt werden, verwenden zusammen mit der eigentlichern Aktion die gleiche Transaktion. Das bedeutet, dass das die Aktion durch eine Exception in der vor dem Ereignis aufgerufenen Callback-Funktion oder in der nach dem Ereignis aufgerufenen Callback-Funktion abgebrochen, d.h. rückgängig gemacht wird.
 
 
 ## Statusmodell ##
@@ -179,5 +180,18 @@ Die Möglichkeit einen Statusübergang durchzuführen, kann auf bestimmte Rollen
 
 Solange noch keine Berechtigung vergeben wurde, sind alle Rollen berechtigt, den Statusübergang durchzuführen. 
 
+## Berechtigungen ##
 
+Der Zugriff auf Enitäten kann auf bestimmte Rollen eingeschränkt werden.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_permission.png]]
+
+Die Art des **Zugriffs** kann für jede Rolle konfiguriert werden.
+
+| Zugriff | Beschreibung |
+|-|-|
+| Lesen | Die Entität darf nur gelesen werden.|
+| Schreiben | Die Entität darf gelesen und verändert werden.|
+| Erstellen | Die Entität darf gelesen und verändert werden. Zusätzlich dürfen auch neue Entitäten erzeugt werden.|
+| Löschen | Die Entität darf gelesen und verändert und gelöscht werden. Zusätzlich dürfen auch neue Entitäten erzeugt werden.|
 
