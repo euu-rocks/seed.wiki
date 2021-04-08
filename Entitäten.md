@@ -5,6 +5,7 @@
 * [Feldgruppen](#feldgruppen)
 * [Funktionen](#funktionen)
 * [Callback-Funktionen](#callback-funktionen)
+* [Statutsmodell](#statusmodell)
 
 ## Einleitung
 
@@ -12,7 +13,7 @@ Entitäten sind Datenobjekte, die in einer **Datenbank-Tabelle** gespeichert wer
 
 Entitäten bestehen aus [Feldern](#felder) verschiedener [Datentypen](#datentypen), denen [Feldgruppen](#feldgruppen) zugeordnet werden können. Für jedes Feld können beliebiege Einschränkungen bezüglich Sicht- und Editierbarkeit definiert werden. 
 
-Entitäten können über ein Statusmodell verfügen. Statusmodelle bestehen aus einer Menge von Status und Statusübergängen zwischen diesen. Statusübergänge können benutzerdefinierte Aktionen auslösen. 
+Entitäten können über ein [Statutsmodell](#statusmodell) verfügen. Statusmodelle bestehen aus einer Menge von Status und [Statusübergängen](#statusübergang) zwischen diesen. Statusübergänge können benutzerdefinierte Aktionen auslösen. 
 
 Es können zusätzlich benutzerdefinierte [Funktionen](#funktionen) oder [Callback-Funktionen](#callback-funktionen) definiert werden, die bei bestimmten [Ereignissen](#ereignisse) ausgeführt werden.
 
@@ -148,4 +149,35 @@ Durch **Übernehmen** werden die Änderungen übernommen und der Dialog geschlos
 | bei Benutzeraktion | Aufruf durch eine Formular-Aktion oder durch REST-Service.|
 
 Alle Ereignisse, die vor und nach einem Ereignis ausgeführt werden, verwenden zusammen mit der eigentlichern Aktion die gleiche Transaktion. Das bedeutet, dass das die Aktion durch eine Exception in der vor dem Ereignis aufgerufenen Callback-Funktion oder in der nach dem Ereignis aufgerufenen Callback-Funktion abgebrochen, d.h. rückgängig gemacht wird.
+
+
+## Statusmodell ##
+
+Entitäten, die einen Prozess darstellen oder in einem Prozess verwendet werden, können über ein Statusmodell verfügen. Ein Statusmodell besteht aus einer Menge von Status und Übergängen zwischen diesen.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_statemodell.png]]
+
+Ein Status besitzt einen einen eindeutigen **Statusnamen** und eine **Statusnummer**. 
+
+Der **initiale Status** ist der Status, der direkt nach der Erstelung der Entität gesetzt wird. Es kann nur ein Status als initialer Status markiert werden.
+
+### Statusübergang ###
+
+Ein Statusübergang besteht aus einem **Quell-Status** und einem **Ziel-Status**.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_status_transition.png]]
+
+Durch einen Statusübergang können [Callback-Funktionen](#callback-funktionen) ausgelöst werden. Zur Auswahl stehen Callback-Funktionen, bei denen das [Ereignis](#ereignisse) "bei Statuswechsel" konfiguriert ist.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_status_function.png]]
+
+Es kann konfiguriert werden, ob die Callback-Funktion **vor** oder **nach** dem Statuswechsel aufgerufen wird. Es sind auch beide Optionen möglich.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_status_permission.png]]
+
+Die Möglichkeit einen Statusübergang durchzuführen, kann auf bestimmte Rollen eingeschränkt werden.
+
+Solange noch keine Berechtigung vergeben wurde, sind alle Rollen berechtigt, den Statusübergang durchzuführen. 
+
+
 
