@@ -14,7 +14,7 @@ Entitäten bestehen aus [Feldern](#felder) verschiedener [Datentypen](#datentype
 
 Entitäten können über ein Statusmodell verfügen. Statusmodelle bestehen aus einer Menge von Status und Statusübergängen zwischen diesen. Statusübergänge können benutzerdefinierte Aktionen auslösen. 
 
-Es können zusätzlich benutzerdefinierte [Funktionen](#funktionen) oder [Callback-Funktionen](#callback-funktionen) definiert werden, die bei bestimmten Ereignissen ausgeführt werden.
+Es können zusätzlich benutzerdefinierte [Funktionen](#funktionen) oder [Callback-Funktionen](#callback-funktionen) definiert werden, die bei bestimmten [Ereignissen](#ereignisse) ausgeführt werden.
 
 ## Entität erstellen
 
@@ -116,7 +116,7 @@ Durch **Übernehmen** werden die Änderungen übernommen und der Dialog geschlos
 
 ## Callback-Funktionen ##
 
-Callback-Funktionen stellen im Gegensatz zu [Funktionen](#funktionen) eigenständige Java-Klassen dar, die das Interface `CallbackFunction` implementieren und deren `call` Methode bei bestimmten Ereignissen, wie z.B. dem Erstellen, Speichern oder Löschen von Objekten, aufgerufen wird.
+Callback-Funktionen stellen im Gegensatz zu [Funktionen](#funktionen) eigenständige Java-Klassen dar, die das Interface `CallbackFunction` implementieren und deren `call` Methode bei bestimmten [Ereignissen](#ereignisse), wie z.B. dem Erstellen, Speichern oder Löschen von Objekten, aufgerufen wird.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_callback_functions.png]]
 
@@ -131,3 +131,21 @@ Durch **Kompilieren** kann der Quellcode testweise kompiliert werden. Treten dab
 Durch **Änderungen verwerfen** werden alle Änderung am Quelltext seit dem Öffnen des Dialogs rückgängig gemacht.
 
 Durch **Übernehmen** werden die Änderungen übernommen und der Dialog geschlossen. Vorher wird der Quelltext testweise kompiliert. Treten dabei Fehler auf, wird der Dialog nicht geschlossen.
+
+### Ereignisse ###
+
+| Ereignis | Beschreibung |
+|-|--|
+| bei Erstellung | Aufruf direkt nach Erzeugung der Entität. Die ID ist zu diesem Zeitpunkt `null`. Dient zum Initialisieren von Feldern.|
+| bei Veränderung | Aufruf bei Veränderung eines Formularfelds. Dient zum sofortigen Berechnen z.B einer Summe aus mehreren Feld-Werten.|
+| bei Statuswechsel | Aufruf vor und / oder nach einem Statusübergang.|
+| vor Einfügen | Aufruf vor 'INSERT' der Entität. Die ID ist zu diesem Zeitpunkt `null`. Wenn die Entiät eine automatische Nummer besitzt, ist diese nun bereits gesetzt.|
+| nach Einfügen | Aufruf nach 'INSERT' der Entität. Die ID ist nun vorhanden.|
+| vor Speichern | Aufruf vor 'UPDATE' der Entität.|
+| nach Speichern | Aufruf nach 'UPDATE' der Entität.|
+| vor Löschen | Aufruf vor 'DELETE' der Entität. Die Entität existiert zu diesem Zeipunkt noch in der DB.|
+| nach Löschen | Aufruf nach 'DELETE' der Entität. Die Entität existiert nun nicht mehr in der DB.|
+| bei Benutzeraktion | Aufruf durch eine Formular-Aktion oder durch REST-Service.|
+
+Alle Ereignisse, die vor und nach einem Ereignis ausgeführt werden, verwenden zusammen mit der eigentlichern Aktion die gleiche Transaktion. Das bedeutet, dass das die Aktion durch eine Exception in der vor dem Ereignis aufgerufenen Callback-Funktion oder in der nach dem Ereignis aufgerufenen Callback-Funktion abgebrochen, d.h. rückgängig gemacht wird.
+
