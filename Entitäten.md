@@ -2,17 +2,19 @@
 * [Entität erstellen](#entität-erstellen)
 * [Entität bearbeiten](#entität-bearbeiten)
 * [Felder](#felder)
+* [Feldgruppen](#feldgruppen)
 * [Funktionen](#funktionen)
+* [Callback-Funktionen](#callback-funktionen)
 
 ## Einleitung
 
-Entitäten sind Datenobjekte, die in einer **Datenbank-Tabelle** gespeichert werden. Sie stehen zusätzlich als generierte **Java-Klassen** zur Verfügung, um sie in Funktionen, Callback-Funktionen oder Jobs über die API anzusprechen. Der Zugriff auf Entitäten kann über eine rollenbasierte Rechteverwaltung eingeschränkt werden.
+Entitäten sind Datenobjekte, die in einer **Datenbank-Tabelle** gespeichert werden. Sie stehen zusätzlich als generierte **Java-Klassen** zur Verfügung, um sie in [Funktionen](#funktionen), [Callback-Funktionen](#callback-funktionen) und Jobs über die API anzusprechen. Der Zugriff auf Entitäten kann über eine rollenbasierte Rechteverwaltung eingeschränkt werden.
 
-Entitäten bestehen aus [Feldern](#felder) verschiedener [Datentypen](#datentypen), die wiederum Feldgruppen zugeordnet werden können. Für jedes Feld können beliebiege Einschränkungen bezüglich Sicht- und Editierbarkeit definiert werden. 
+Entitäten bestehen aus [Feldern](#felder) verschiedener [Datentypen](#datentypen), denen [Feldgruppen](#feldgruppen) zugeordnet werden können. Für jedes Feld können beliebiege Einschränkungen bezüglich Sicht- und Editierbarkeit definiert werden. 
 
 Entitäten können über ein Statusmodell verfügen. Statusmodelle bestehen aus einer Menge von Status und Statusübergängen zwischen diesen. Statusübergänge können benutzerdefinierte Aktionen auslösen. 
 
-Es können zusätzlich benutzerdefinierte Funktionen oder Callback-Functionen definiert werden, die bei bestimmten Ereignissen ausgeführt werden.
+Es können zusätzlich benutzerdefinierte [Funktionen](#funktionen) oder [Callback-Funktionen](#callback-funktionen) definiert werden, die bei bestimmten Ereignissen ausgeführt werden.
 
 ## Entität erstellen
 
@@ -67,6 +69,8 @@ Für **indexierte** Felder wird ein Datenbank-Index für die Tabellenspalte erze
 
 **Berechnete** Felder stellen selbst keine Tabellenspalte dar, sondern werden über eine Berechnungsformel erzeugt. Eine Berechnungsformel ist ein SQL-Fragment, in dem Felder der Entität verwendet werden können.
 
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_field_calculated.png]]
+
 ### Datentypen ###
 
 Seed unterstützt alle Datentypen, die auch in Liquibase unterstützt werden.
@@ -88,9 +92,15 @@ Seed unterstützt alle Datentypen, die auch in Liquibase unterstützt werden.
 | Text (lang)         | String     | CLOB              | text              |
 
 
+## Feldgruppen ##
+
+Durch Feldgruppen können Felder zu logischen Einheiten zusammengefasst werden. Feldgruppen werden in Feldeinschränkungen verwendet und bei der automatischen Layout-Erzeugung berücksichtigt.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_fieldgroup.png]]
+
 ## Funktionen ##
 
-Funktionen sind zusätzliche, benutzerdefinierte Methoden in der generierten Java-Klasse der Entität. Sie können in anderen Funktionen, Callback-Funktionen und Jobs verwendet werden. 
+Funktionen sind zusätzliche, benutzerdefinierte Methoden in der generierten Java-Klasse der Entität. Sie können in anderen Funktionen, [Callback-Funktionen](#callback-funktionen) und Jobs verwendet werden. 
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_functions.png]]
 
@@ -104,4 +114,20 @@ Durch **Änderungen verwerfen** werden alle Änderung am Quelltext seit dem Öff
 
 Durch **Übernehmen** werden die Änderungen übernommen und der Dialog geschlossen. Vorher wird der Quelltext testweise kompiliert. Treten dabei Fehler auf, wird der Dialog nicht geschlossen.
 
+## Callback-Funktionen ##
 
+Callback-Funktionen stellen im Gegensatz zu [Funktionen](#funktionen) eigenständige Java-Klassen dar, die das Interface `CallbackFunction` implementieren und deren `call` Methode bei bestimmten Ereignissen, wie z.B. dem Erstellen, Speichern oder Löschen von Objekten, aufgerufen wird.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_callback_functions.png]]
+
+Callback-Funktionen können **aktiv** oder inaktiv sein. Inaktive Calllback-Funktionen werden nicht ausgeführt.
+
+Durch Anklicken von **Quelltext bearbeiten...** öffnet sich ein Dialog zur Eingabe des Quelltexts der Klasse. Bis auf die Struktur, kann die Klasse beliebig ergänzt werden.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_callback_function_code.png]]
+
+Durch **Kompilieren** kann der Quellcode testweise kompiliert werden. Treten dabei Fehler auf, werden diese im unteren Teil des Fensters angezeigt.
+
+Durch **Änderungen verwerfen** werden alle Änderung am Quelltext seit dem Öffnen des Dialogs rückgängig gemacht.
+
+Durch **Übernehmen** werden die Änderungen übernommen und der Dialog geschlossen. Vorher wird der Quelltext testweise kompiliert. Treten dabei Fehler auf, wird der Dialog nicht geschlossen.
