@@ -1,4 +1,5 @@
 Welcome to the seed wiki!
 
-[[Entitäten|Entitäten]]
-[[Filter|Filter]]
+* [[Entitäten|Entitäten]]
+* [[Filter|Filter]]
+
