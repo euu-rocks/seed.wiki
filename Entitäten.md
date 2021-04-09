@@ -5,18 +5,18 @@
 * [Feldgruppen](#feldgruppen)
 * [Funktionen](#funktionen)
 * [Callback-Funktionen](#callback-funktionen)
-* [Statutsmodell](#statusmodell)
+* [Statusmodell](#statusmodell)
 * [Berechtigungen](#berechtigungen)
 
 ## Einleitung
 
-Entitäten sind Datenobjekte, die in einer **Datenbank-Tabelle** gespeichert werden. Sie stehen zusätzlich als generierte **Java-Klassen** zur Verfügung, um sie in [Funktionen](#funktionen), [Callback-Funktionen](#callback-funktionen) und Jobs über die API anzusprechen. Der [Zugriff](#berechtigungen) auf Entitäten kann über eine rollenbasierte Rechteverwaltung eingeschränkt werden.
+Entitäten sind Datenobjekte, die in einer **Datenbank-Tabelle** gespeichert werden. Sie stehen zusätzlich als generierte **Java-Klasse** zur Verfügung, um sie in Formularen darzustellen und in [Funktionen](#funktionen), [Callback-Funktionen](#callback-funktionen) und Jobs über die API anzusprechen. Der [Zugriff](#berechtigungen) auf Entitäten kann über eine rollenbasierte Rechteverwaltung eingeschränkt werden.
 
 Entitäten bestehen aus [Feldern](#felder) verschiedener [Datentypen](#datentypen), denen [Feldgruppen](#feldgruppen) zugeordnet werden können. Für jedes Feld können beliebiege Einschränkungen bezüglich Sicht- und Editierbarkeit definiert werden. 
 
 Entitäten können über ein [Statutsmodell](#statusmodell) verfügen. Statusmodelle bestehen aus einer Menge von Status und [Statusübergängen](#statusübergang) zwischen diesen. Statusübergänge können benutzerdefinierte Aktionen auslösen. 
 
-Es können zusätzlich benutzerdefinierte [Funktionen](#funktionen) oder [Callback-Funktionen](#callback-funktionen) definiert werden, die bei bestimmten [Ereignissen](#ereignisse) ausgeführt werden.
+Es können benutzerdefinierte [Funktionen](#funktionen) oder [Callback-Funktionen](#callback-funktionen) definiert werden, die bei bestimmten [Ereignissen](#ereignisse) aufgerufen werden.
 
 ## Entität erstellen
 
@@ -39,15 +39,15 @@ Nachdem alle Felder angelegt wurden wird die Entität über die Schaltfläche **
 
 Der **Name** bezeichnet den eindeutigen Namen der Entitiät. Bestimmte Buchstaben wie z.B. Sonderzeichen dürfen nicht Bestansteil eines Tabellennamens sein. Intern wird deshalb ein gefilteter Name verwendet, der als Tooltip über dem Namen angezeigt wird.\
 \
-Der **Identifizierer** bezeichnet ein Muster, das zur Darstellung der Entität z.B. in Referenzfeldern dient. Feldnamen werden dabei in geschweifte Klammern gesetzt. Wenn kein Identifizierer angegeben wird, verwendet das System einen aus dem Entitätsnamen und dem ersten Autonum- oder Textfeld-Namen\
+Der **Identifizierer** bezeichnet ein Muster, das zur Darstellung der Entität z.B. in Referenzfeldern dient. Feldnamen werden dabei in geschweifte Klammern gesetzt. Wenn kein Identifizierer angegeben wird, verwendet das System einen aus dem Entitätsnamen und dem ersten Autonum- oder Textfeld-Namen hergeleiteten Identifizierer.\
 \
-**Basiert auf** bezeichnet die generische Entität, wenn vorhanden. Eine generische Entität ist eine Musterentität, auf der diese Entität basiert.\
+**Basiert auf** bezeichnet den Namen der generischen Entität, wenn diese vorhanden ist. Eine generische Entität ist eine Musterentität, auf der diese Entität basiert.\
 \
 Der **Tabellenname** bezeichnet den Namen der Datenbank-Tabelle. Wenn kein Tabellenname angegeben wird, verwendet das Sytem einen aus dem Namen hergeleiteten Tabellennamen.
 
 ## Felder ##
 
-Entitäten-Felder entsprechen Spalten in einer Datenbank-Tabelle und Objektvariablen in der generierten Java-Klasse.
+Felder entsprechen Spalten in einer Datenbank-Tabelle und Objektvariablen in der generierten Java-Klasse.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_fields.png]]
 
@@ -55,9 +55,9 @@ Der **Feldname** bezeichnet den eindeutigen Namen des Feldes. Bestimmte Buchstab
 
 Der **Spaltenname** bezeichnet den Namen der Datenbank-Tabellenspalte. Wenn kein Spaltenname angegeben wird, verwendet das Sytem einen aus dem Feldnamen hergeleiteten Spaltennamen.
 
-Ein Feld kann einer **Feldgruppe** angehören. Feldgruppen werden z.B. zum Gruppieren von Feldern in automatischen Layouts verwendet.
+Ein Feld kann einer **Feldgruppe** angehören. [Feldgruppen](#feldgruppen) werden z.B. zum Gruppieren von Feldern in automatischen Layouts verwendet.
 
-Der **Datentyp** definiert den Datentyp der Datenbank-Tabellenspalte und der Objektvariablen in der generierten Java-Klasse.
+Der **Datentyp** definiert den [Datentyp](#datentypen) der Datenbank-Tabellenspalte und der Objektvariablen in der generierten Java-Klasse.
 
 Die **Länge** definiert die Größe der Datenbank-Tabellenspalte. Wenn kein Wert angegeben wird, verwendet das System einen Standardwert.
 
@@ -149,18 +149,18 @@ Durch **Übernehmen** werden die Änderungen übernommen und der Dialog geschlos
 | nach Löschen | Aufruf nach 'DELETE' der Entität. Die Entität existiert nun nicht mehr in der DB.|
 | bei Benutzeraktion | Aufruf durch eine Formular-Aktion oder durch REST-Service.|
 
-Alle Ereignisse, die vor und nach einer Aktion ausgeführt werden, verwenden zusammen mit der eigentlichern Aktion die gleiche Transaktion. Das bedeutet, dass das die Aktion durch eine Exception in der vor dem Ereignis aufgerufenen Callback-Funktion oder in der nach dem Ereignis aufgerufenen Callback-Funktion abgebrochen, d.h. rückgängig gemacht wird.
+Alle Ereignisse, die vor und nach einer Aktion ausgeführt werden, verwenden zusammen mit der eigentlichern Aktion die gleiche Transaktion. Das bedeutet, dass die Aktion durch eine Exception in der vor dem Ereignis aufgerufenen Callback-Funktion oder in der nach dem Ereignis aufgerufenen Callback-Funktion abgebrochen, d.h. rückgängig gemacht wird.
 
 
 ## Statusmodell ##
 
-Entitäten, die einen Prozess darstellen oder in einem Prozess verwendet werden, können über ein Statusmodell verfügen. Ein Statusmodell besteht aus einer Menge von Status und Übergängen zwischen diesen.
+Entitäten, die einen Prozess darstellen oder in einem Prozess verwendet werden, können über ein Statusmodell verfügen. Ein Statusmodell besteht aus einer Menge von Status und [Übergängen](#statusübergang) zwischen diesen.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_statemodell.png]]
 
 Ein Status besitzt einen einen eindeutigen **Statusnamen** und eine **Statusnummer**. 
 
-Der **initiale Status** ist der Status, der direkt nach der Erstelung der Entität gesetzt wird. Es kann nur ein Status als initialer Status markiert werden.
+Der **initiale Status** ist der Status, der direkt nach der Erstellung der Entität gesetzt wird. Es kann nur ein Status als initialer Status markiert werden.
 
 ### Statusübergang ###
 
