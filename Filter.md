@@ -7,7 +7,7 @@
 
 Filter dienen dazu eine Menge von Entitäten durch die Angabe von Filterkriterien einzuschränken. Filter können entweder durch die explizite Angabe von [Filterkriterien](#filterkriterien) oder über eine [HQL-Abfrage](#hql-abfrage) definiert werden.
 
-Filter können in Formularen, über den REST-Service und in Callback-Funktionen über die API verwendet werden.
+Filter können in Formularen, über den REST-Service und in [[Callback-Funktionen|Entitäten#callback-funktionen]] über die API verwendet werden.
 
 ## Filter erstellen ##
 
