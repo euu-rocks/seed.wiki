@@ -1,6 +1,7 @@
 * [Einleitung](#einleitung)
 * [Transformation erstellen](#transformation-erstellen)
 * [Elemente](#elemente)
+* [Unterobjekte](#unterobjekte)
 
 ## Einleitung ##
 
@@ -23,6 +24,24 @@ Im anschließenden Dialog muß eine **Quell-Entität** und eine **Ziel-Entität*
 ## Elemente ##
 
 Ein Element definiert die Beziehung zwischen einem Feld in der Quell-Entitität und einem Feld in der Ziel-Entität.
+Es können nur Felder des selben Datentyps verbunden werden. Wenn Felder auch in beiden Entitäten den gleichen Namen haben, können über die Schaltfläche **Automatisch verbinden** automatisch entsprechende Elemente angelegt werden.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/transform/transformer_elements.png]]
+
+Über die Schaltfläche **Neues Element** konnen Elemente auch manuell angelegt werden.
+
+## Unterobjekte ##
+
+Es können auch Werte von Unterobjekt-Feldern übertragen werden.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/transform/transformer_nesteds.png]]
+
+Über die Schaltfläche **Neue Transformation** im Reiter Unterobjekte kann eine neue Beziehung zwischen einem **Quell-Unterobjekt** und einen **Ziel-Unterobjekt** definiert werden. 
+
+### Unterobjekt-Elemente ###
+
+Die Definition von Unterobjekt-Elementen entspricht der von einfachen [Elementen](#elemente).
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/transform/transformer_nested_elements.png]]
+
 
