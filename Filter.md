@@ -33,7 +33,7 @@ Der **Wert** bezeichnet den Vergleichswert. Die Art des Wertes und damit das Ein
 
 ## HQL-Abfrage ##
 
-**HQL** ist die Abfragesprache des Hibernate-Frameworks. Über HQL-Abfragen können komplexere Abfragen als über [Filterkriterien](#filterkriterien) definiert werden. Dieses Beispiel ist jedoch nur ein Equivalent zur [Filterkriterien](#filterkriterien)-Definition.
+**HQL** ist die [Abfragesprache](https://docs.jboss.org/hibernate/orm/3.3/reference/en/html/queryhql.html) des Hibernate-Frameworks. Über HQL-Abfragen können komplexere Abfragen als über [Filterkriterien](#filterkriterien) definiert werden. Dieses Beispiel ist jedoch nur ein Equivalent zur [Filterkriterien](#filterkriterien)-Definition.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/filter/filter_hql.png]]
 
