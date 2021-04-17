@@ -2,6 +2,8 @@
 * [Transformation erstellen](#transformation-erstellen)
 * [Elemente](#elemente)
 * [Unterobjekte](#unterobjekte)
+* [Funktionen](#funktionen)
+* [Berechtigungen](#berechtigungen)
 
 ## Einleitung ##
 
@@ -9,7 +11,7 @@ Transformationen dienen dazu, die Werte bestimmter Felder einer Entität in die 
 
 Transformationen können zum Erstellen von Enitäten auf Basis anderer Enitäten genutzt werden, z.B. um eine Rechnung aus den Daten eines Auftrags zu erzeugen. Transformationen können aber auch zum Übertragen von bestimmten Feldwerten in eine andere, bestehende Entität verwendet werden.
 
-Transformationen können Funktionen aufrufen und durch Berechtigungen auf bestimmte Rollen eingeschränkt werden.
+Transformationen können benutzerdefinierte [Funktionen](#funktionen) auslösen und durch [Berechtigungen](#berechtigungen) auf bestimmte Rollen eingeschränkt werden.
 
 ## Transformation erstellen ##
 
@@ -44,4 +46,27 @@ Die Definition von Unterobjekt-Elementen entspricht der von einfachen [Elementen
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/transform/transformer_nested_elements.png]]
 
+## Funktionen ##
+
+Beim Ausführen einer Transformation können benutzerdefinierte Funktionen ausgelöst werden.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/transform/transformer_function.png]]
+
+Es kann konfiguriert werden, ob die Funktion vor oder nach der Transformation aufgerufen wird. Es sind auch beide Optionen möglich.
+
+Sobald ein **Funktionsname** eingegeben wurde, kann durch Klicken auf **Quelltext bearbeiten** der Quelltext der Funktion eingegeben werden. 
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/transform/transformer_function_code.png]]
+
+Durch **Kompilieren** kann der Quellcode testweise kompiliert werden. Treten dabei Fehler auf, werden diese im unteren Teil des Fensters angezeigt.
+
+Durch **Änderungen verwerfen** werden alle Änderung am Quelltext seit dem Öffnen des Dialogs rückgängig gemacht.
+
+Durch **Übernehmen** werden die Änderungen übernommen und der Dialog geschlossen. Vorher wird der Quelltext testweise kompiliert. Treten dabei Fehler auf, wird der Dialog nicht geschlossen.
+
+## Berechtigungen ##
+
+Die Ausführung von Transformationen kann auf bestimmte Rollen eingeschränkt werden.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/transform/transformer_function_permissions.png]]
 
