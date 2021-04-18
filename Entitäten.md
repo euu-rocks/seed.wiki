@@ -3,6 +3,7 @@
 * [Entität bearbeiten](#entität-bearbeiten)
 * [Felder](#felder)
 * [Feldgruppen](#feldgruppen)
+* [Unterobjekte](#unterobjekte)
 * [Funktionen](#funktionen)
 * [Callback-Funktionen](#callback-funktionen)
 * [Statusmodell](#statusmodell)
@@ -14,6 +15,8 @@ Entitäten sind Datenobjekte, die in einer **Datenbank-Tabelle** gespeichert wer
 
 Entitäten bestehen aus [Feldern](#felder) verschiedener [Datentypen](#datentypen), denen [Feldgruppen](#feldgruppen) zugeordnet werden können. Für jedes Feld können beliebiege Einschränkungen bezüglich Sicht- und Editierbarkeit definiert werden. 
 
+Entitäten können über [Unterobjekte](#unterobjekte) verfügen, die als Listen in der Java-Klasse zur Verfügung stehen.
+
 Entitäten können über ein [Statutsmodell](#statusmodell) verfügen. Statusmodelle bestehen aus einer Menge von Status und [Statusübergängen](#statusübergang) zwischen diesen. Statusübergänge können benutzerdefinierte Aktionen auslösen. 
 
 Es können benutzerdefinierte [Funktionen](#funktionen) oder [Callback-Funktionen](#callback-funktionen) definiert werden, die bei bestimmten [Ereignissen](#ereignisse) aufgerufen werden.
@@ -22,7 +25,7 @@ Es können benutzerdefinierte [Funktionen](#funktionen) oder [Callback-Funktione
 
 Unter dem Menüpunkt Administration / Entitäten wird über die Schaltfläche **Neue Entität** eine neue Entität erstellt.
 
-[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/create_entity.png]]
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_create.png]]
 
 Im anschließenden Dialog muß ein **Name** für die Entität gewählt werden. Zusätzlich kann durch die Option **automatisches Formaular** ein Formular zur Anzeige und Bearbeitung der Entität erzeugt werden.
 
@@ -49,7 +52,7 @@ Der **Tabellenname** bezeichnet den Namen der Datenbank-Tabelle. Wenn kein Tabel
 
 Felder entsprechen Spalten in einer Datenbank-Tabelle und Objektvariablen in der generierten Java-Klasse.
 
-[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_fields.png]]
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_edit.png]]
 
 Der **Feldname** bezeichnet den eindeutigen Namen des Feldes. Bestimmte Buchstaben wie z.B. Sonderzeichen dürfen nicht Bestansteil einer Tabellenspalte sein. Intern wird deshalb ein gefilteter Name verwendet, der als Tooltip über dem Feldnamen angezeigt wird.
 
@@ -68,6 +71,8 @@ Ein **Pflichtfeld** bezeichnet ein Feld, das ausgefüllt werden muß. Die entspr
 In einem **eindeutigen** Feld müssen die Werte einer Spalte über alle Objekte einer Entität eindeutig sein. Die Datenbank-Tabellenspalte hat ein UNIQUE KEY constraint.
 
 Für **indexierte** Felder wird ein Datenbank-Index für die Tabellenspalte erzeugt. Ein Index ermöglicht eine beschleunigte Suche.
+
+Feldinhalte, für deren Felder die **Volltextsuche** aktiviert ist, werden über die Volltextsuche gefunden.
 
 **Berechnete** Felder stellen selbst keine Tabellenspalte dar, sondern werden über eine Berechnungsformel erzeugt. Eine Berechnungsformel ist ein SQL-Fragment, in dem Felder der Entität verwendet werden können.
 
@@ -99,6 +104,12 @@ Seed unterstützt alle Datentypen, die auch in Liquibase unterstützt werden.
 Durch Feldgruppen können Felder zu logischen Einheiten zusammengefasst werden. Feldgruppen werden in Feldeinschränkungen verwendet und bei der automatischen Layout-Erzeugung berücksichtigt.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_fieldgroup.png]]
+
+## Unterobjekte ##
+
+Als Unterobjekte können andere Entitäten definiert werden, die ein Referenzfeld auf die übergeordnete Entität besitzen.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_nested.png]]
 
 ## Funktionen ##
 
