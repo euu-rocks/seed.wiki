@@ -64,6 +64,12 @@ Der **Datentyp** definiert den [Datentyp](#datentypen) der Datenbank-Tabellenspa
 
 Die **Länge** definiert die Größe der Datenbank-Tabellenspalte. Wenn kein Wert angegeben wird, verwendet das System einen Standardwert.
 
+**Automatische Nummern** bestehen im einfachsten Fall nur aus einer fortlaufenden Nummer beginnt bei 1. Es kann auch ein anderer **Startwert** angegeben werden sowie ein **Muster**, welches der Zahl vorngestellt wird.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_autonum.png]]
+
+Das Muster kann Bestandteile des aktuellen Datums enthalten, z.B. ``{yyyy}`` für das aktuelle Jahr und ``{MM}`` für den aktuellen Monat. Muster, die Datumsbestandteile enthalten, setzen bei deren Überlauf, also z.B. im neuen Jahr, den Zähler auf den Startwert zurück.
+
 ### Optionen ###
 
 Ein **Pflichtfeld** bezeichnet ein Feld, das ausgefüllt werden muß. Die entsprechende Datenbank-Tabellenspalte ist als NOT NULL definert.
@@ -110,6 +116,8 @@ Durch Feldgruppen können Felder zu logischen Einheiten zusammengefasst werden. 
 Als Unterobjekte können andere Entitäten definiert werden, die ein Referenzfeld auf die übergeordnete Entität besitzen.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_nested.png]]
+
+Unterobjekte werden z.B. in Unterformularen verwendet.
 
 ## Funktionen ##
 
@@ -196,6 +204,8 @@ Solange noch keine Berechtigung vergeben wurde, sind alle Rollen berechtigt, den
 Der Zugriff auf Enitäten kann auf bestimmte Rollen eingeschränkt werden.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_permission.png]]
+
+Solange noch keine Berechtigungen vergeben wurden, sind alle Rollen berechtigt.
 
 Die Art des **Zugriffs** kann für jede Rolle konfiguriert werden.
 
