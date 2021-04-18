@@ -2,6 +2,8 @@
 * [Import/Export erstellen](#import/export-erstellen)
 * [Felder](#felder)
 * [Einstellungen](#einstellungen)
+* [Daten importieren](#daten-importieren)
+* [Daten exportieren](#daten-exportieren)
 
 ## Einleitung ## 
 
@@ -36,5 +38,37 @@ Die Formatierung der Export-Datei kann über zahlreiche Einstellungen angepasst 
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/transfer/transfer_settings.png]]
 
-Als **Separator** wird standardmäßig ein Komma verwendet. 
+Als **Separator** wird standardmäßig ein Komma verwendet.
+
+## Daten importieren ##
+
+Nachdem die Import / Eport - Definition gespeichert wurde, können Objekte über die Schaltfläche **Importieren** importiert werden.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/transfer/transfer_import.png]]
+
+Durch die Option **alles oder nichts importieren** werden alle Objekte in einer Transaktion importiert. Tritt bei einem Objekt ein Fehler auf, werden alle Objekte wieder verworfen. Ist die Option deaktiv, werden nur fehlerhafte Objekte verworfen.
+
+Wenn die Option **neue Objekte anlegen** aktiv ist, werden Objekte, die aktuell noch nicht im System vorhanden sind, neu angelegt.
+
+Wenn die Option **vorhandene Objekte aktualiseren** aktiv ist, werden Objekte, die bereits im System vorhanden sind, mit den Daten aus der Import-Datei aktualisert.
+
+Wenn die Option **Callback-Funktionen ausführen** gewählt ist, werden alle aktiven Callback-Funktionen der Enität ausgeführt, sofern vorhanden. Ist die Option deaktiv, werden die Objekte direkt in die Datenbank geschrieben.
+
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/transfer/transfer_import_result.png]]
+
+Nach dem Import wird eine Übersicht über das Ergebnis angezeigt.
+
+## Daten exportieren ##
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/transfer/transfer_export.png]]
+
+Über die Schaltfläche **Exportieren** können alle Objekte über einen File-Download exportiert werden.
+
+
+
+
+
+
+ 
 
