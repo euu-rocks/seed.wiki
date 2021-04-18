@@ -7,7 +7,7 @@
 
 ## Einleitung ##
 
-Transformationen dienen dazu, die Werte bestimmter Felder einer Entität in die Felder einer anderen Entität zu kopieren. Feldinhalte von Unterobjekten können ebenfalls kopiert werden. 
+Transformationen dienen dazu, die Werte bestimmter Felder einer [[Entitäten|Entitäten]] in die Felder einer anderen Entität zu kopieren. Feldinhalte von Unterobjekten können ebenfalls kopiert werden. 
 
 Transformationen können zum Erstellen von Enitäten auf Basis anderer Enitäten genutzt werden, z.B. um eine Rechnung aus den Daten eines Auftrags zu erzeugen. Transformationen können aber auch zum Übertragen von bestimmten Feldwerten in eine andere, bestehende Entität verwendet werden.
 
@@ -68,5 +68,6 @@ Durch **Übernehmen** werden die Änderungen übernommen und der Dialog geschlos
 
 Die Ausführung von Transformationen kann auf bestimmte Rollen eingeschränkt werden.
 
-[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/transform/transformer_function_permissions.png]]
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/transform/transformer_permissions.png]]
 
+Solange noch keine Berechtigungen vergeben wurden, sind alle Rollen berechtigt.
