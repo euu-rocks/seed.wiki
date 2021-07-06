@@ -15,7 +15,7 @@ Unter dem Menüpunkt Administration / Entitäten / Filter wird über die Schaltf
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/filter/filter_create.png]]
 
-Im anschließenden Dialog muß eine **Entität** gewählt werden, für die der Filter erstelt werden soll.
+Im anschließenden Dialog muß eine **Entität** gewählt werden, für die der Filter erstellt werden soll.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/filter/filter_create_dialog.png]]
 
