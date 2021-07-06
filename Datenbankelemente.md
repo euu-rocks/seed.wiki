@@ -22,7 +22,13 @@ Im anschließenden Dialog muß der Typ des Datenbankelements gewählt werden. Un
 
 Der **Name** bezeichnet den eindeutigen Namen des Datenbankelements.
 
-Bestimmte Zeichen wie z.B. Sonderzeichen dürfen nicht Bestansteil eines Namens sein. Deshalb wird ein **interner Name** verwendet, aus dem diese Zeichen entfernt oder umgewandelt werden.
+Bestimmte Zeichen wie z.B. Sonderzeichen dürfen nicht Bestansteil eines Namens sein. Deshalb wird ein **interner Name** verwendet, aus dem diese Zeichen entfernt oder umgewandelt werden. Wie im Screenshot zu sehen werden Leerzeichen z.B. in Unterstriche umgewandelt.
+
+Im Reiter **SQL-Ausdruck** erfolgt die Definition des eigentlichen Datenbankelements. Im dargestellten Beispiel einer View wird nur die zu Grunde liegende SQL-Abfrage ohne den Ausdruck ''CREATE VIEW'' angegeben.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/dbobject/dbobject_edit_function.png]]
+
+
 
 
 
