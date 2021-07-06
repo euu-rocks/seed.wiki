@@ -24,11 +24,12 @@ Der **Name** bezeichnet den eindeutigen Namen des Datenbankelements.
 
 Bestimmte Zeichen wie z.B. Sonderzeichen dürfen nicht Bestansteil eines Namens sein. Deshalb wird ein **interner Name** verwendet, aus dem diese Zeichen entfernt oder umgewandelt werden. Wie im Screenshot zu sehen werden Leerzeichen z.B. in Unterstriche umgewandelt.
 
-Im Reiter **SQL-Ausdruck** erfolgt die Definition des eigentlichen Datenbankelements. Im dargestellten Beispiel einer View wird nur die zu Grunde liegende SQL-Abfrage ohne den Ausdruck ``CREATE VIEW`` angegeben.\
+Im Reiter **SQL-Ausdruck** erfolgt die Definition des eigentlichen Datenbankelements. Im dargestellten Beispiel einer View wird nur die zu Grunde liegende SQL-Abfrage ohne den Ausdruck ``CREATE VIEW`` angegeben.
+
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/dbobject/dbobject_edit_function.png]]
 
-Bei Funktionen, Prozeduren und Triggern muß jedoch der **komplette SQL-Ausdruck** zum Erzeugen des Elements abgegeben werden, wie im abgebildeten Beispiel.
+Im Gegensatz dazu muß bei Funktionen, Prozeduren und Triggern jedoch der **komplette SQL-Ausdruck** zum Erzeugen des Elements angegeben werden, wie im abgebildeten Beispiel.
 
 
 
