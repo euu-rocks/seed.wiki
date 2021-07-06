@@ -1,5 +1,6 @@
 * [Einleitung](#einleitung)
 * [Datenbankelement erstellen](#datenbankelement-erstellen)
+* [Datenbankelement bearbeiten](#datenbankelement-bearbeiten)
 
 ## Einleitung ##
 
@@ -14,5 +15,17 @@ Unter dem Menüpunkt Administration / Datenbankelemente wird über die Schaltfl�
 Im anschließenden Dialog muß der Typ des Datenbankelements gewählt werden. Unterstützt werden Views, Funktionen, Prozeduren und Trigger.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/dbobject/dbobject_create_dialog.png]]
+
+## Datenbankelement bearbeiten ##
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/dbobject/dbobject_edit.png]]
+
+Der **Name** bezeichnet den eindeutigen Namen des Datenbankelements.
+
+Bestimmte Zeichen wie z.B. Sonderzeichen dürfen nicht Bestansteil eines Namens sein. Deshalb wird ein **interner Name** verwendet, aus dem diese Zeichen entfernt oder umgewandelt werden.
+
+
+
+
 
 
