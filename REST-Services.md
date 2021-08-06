@@ -1,12 +1,13 @@
 * [Einleitung](#einleitung)
 * [REST-Service](#rest-service-erstellen)
 * [REST-Service bearbeiten](#rest-service-bearbeiten)
+* [REST-Service aufrufen](#rest-service-aufrufen)
 * [Funktionen](#funktionen)
 * [Berechtigungen](#berechtigungen)
 
 ## Einleitung
 
-REST-Services bestehen aus benutzerdefinierten Funktionen, die über ein Mapping per HTTP-Request aufgerufen werden können.
+REST-Services bestehen aus benutzerdefinierten [Funktionen](#funktionen), die über ein Mapping per HTTP-Request aufgerufen werden können.
 Der [Zugriff](#berechtigungen) auf REST-Services kann über eine rollenbasierte Rechteverwaltung eingeschränkt werden.
 
 //TODO: vordefinierte Services
@@ -25,6 +26,15 @@ Der **Name** bezeichnet den eindeutigen Namen des REST-Service.
 
 Das **Mapping** bezeichnet den Pfad-Bestandteil, unter dem der Service aufgerufen werden kann.
 Wird kein Mapping angegeben, wird dieses aus dem Namen abgeleitet.
+
+## REST-Service aufrufen ##
+
+Alle REST-Service Aufrufe beginnen mit dem Pfad `/seed/rest`. 
+Darauf folgt das Service-Mapping sowie das Funktions-Mapping. Alle weiteren Pfad-Bestandteile werden als Parameter der Funktion interprepiert.
+
+Beispiel: `/seed/rest/<service-mapping>/funktions-mapping>/parameter1/parameter2`
+
+Es können belibig viele Parameter übergeben weden.
 
 ## Funktionen ##
 
