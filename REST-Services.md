@@ -1,6 +1,7 @@
 * [Einleitung](#einleitung)
 * [REST-Service](#rest-service-erstellen)
 * [REST-Service bearbeiten](#rest-service-bearbeiten)
+* [Funktionen](#funktionen)
 * [Berechtigungen](#berechtigungen)
 
 ## Einleitung
@@ -16,7 +17,7 @@ Unter dem Menüpunkt Administration / REST-Services wird über die Schaltfläche
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/rest/rest_create.png]]
 
-## Entität bearbeiten ##
+## REST-Service bearbeiten ##
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/rest/rest_edit.png]]
 
@@ -24,6 +25,12 @@ Der **Name** bezeichnet den eindeutigen Namen des REST-Service.
 
 Das **Mapping** bezeichnet den Pfad-Bestandteil, unter dem der Service aufgerufen werden kann.
 Wird kein Mapping angegeben, wird dieses aus dem Namen abgeleitet.
+
+## Funktionen ##
+
+Funktionen stellen eigenständige Java-Klassen dar, die das Interface `RestFunction` implementieren und deren `call` Methode bei bei einem HTTP-Request, der dem angegebenen Mapping entspricht, aufgerufen wird.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/rest/rest_function.png]]
 
 ## Berechtigungen ##
 
