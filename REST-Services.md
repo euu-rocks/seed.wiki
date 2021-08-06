@@ -1,5 +1,7 @@
 * [Einleitung](#einleitung)
 * [REST-Service](#rest-service-erstellen)
+* [REST-Service bearbeiten](#rest-service-bearbeiten)
+* [Berechtigungen](#berechtigungen)
 
 ## Einleitung
 
@@ -13,6 +15,15 @@ Der [Zugriff](#berechtigungen) auf REST-Services kann über eine rollenbasierte 
 Unter dem Menüpunkt Administration / REST-Services wird über die Schaltfläche **Neuer REST-Service** ein neuer REST-Service erstellt.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/rest/rest_create.png]]
+
+## Entität bearbeiten ##
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/rest/rest_edit.png]]
+
+Der **Name** bezeichnet den eindeutigen Namen des REST-Service.
+
+Das **Mapping** bezeichnet den Pfad-Bestandteil, unter dem der Service aufgerufen werden kann.
+Wird kein Mapping angegeben, wird dieses aus dem Namen abgeleitet.
 
 ## Berechtigungen ##
 
