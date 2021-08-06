@@ -5,4 +5,5 @@ Welcome to the seed wiki!
 * [[Transformationen|Transformationen]]
 * [[Import / Export|Import - Export]]
 * [[Datenbankelemente|Datenbankelemente]]
+* [[REST Services|REST Services]]
 
