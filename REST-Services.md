@@ -43,9 +43,16 @@ Durch Anklicken von **Quelltext bearbeiten...** öffnet sich ein Dialog zur Eing
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/rest/rest_function_code.png]]
 
+Durch **Kompilieren** kann der Quellcode testweise kompiliert werden. Treten dabei Fehler auf, werden diese im unteren Teil des Fensters angezeigt.
+
+Durch **Änderungen verwerfen** werden alle Änderung am Quelltext seit dem Öffnen des Dialogs rückgängig gemacht.
+
+Durch **Übernehmen** werden die Änderungen übernommen und der Dialog geschlossen. Vorher wird der Quelltext testweise kompiliert. Treten dabei Fehler auf, wird der Dialog nicht geschlossen.
 
 ## Berechtigungen ##
 
 Der Zugriff auf REST-Services kann auf bestimmte Rollen eingeschränkt werden.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/rest/rest_permission.png]]
+
+Solange noch keine Berechtigungen vergeben wurden, sind alle Rollen berechtigt.
