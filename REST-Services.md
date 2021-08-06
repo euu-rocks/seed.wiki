@@ -32,6 +32,18 @@ Funktionen stellen eigenständige Java-Klassen dar, die das Interface `RestFunct
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/rest/rest_function.png]]
 
+Die **HTTP-Methode** definiert, ob die Funktion per GET oder POST aufgerufen werden soll.
+
+Der **Name** bezeichnet den eindeutigen Namen der Funktion. Da der Name auch als Name der Klasse verwendet wird, dürfen bestimmte Buchstaben wie z.B. Sonderzeichen nicht Bestansteil des Namen sein. Intern wird deshalb ein gefilteter Name verwendet.
+
+Das **Mapping** bezeichnet den Pfad-Bestandteil, unter dem die Funktion aufgerufen werden kann.
+Wird kein Mapping angegeben, wird dieses aus dem Namen abgeleitet.
+
+Durch Anklicken von **Quelltext bearbeiten...** öffnet sich ein Dialog zur Eingabe des Quelltexts der Funktion.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/rest/rest_function_code.png]]
+
+
 ## Berechtigungen ##
 
 Der Zugriff auf REST-Services kann auf bestimmte Rollen eingeschränkt werden.
