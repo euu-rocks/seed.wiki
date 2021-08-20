@@ -4,13 +4,14 @@
 * [REST-Service aufrufen](#rest-service-aufrufen)
 * [Funktionen](#funktionen)
 * [Berechtigungen](#berechtigungen)
+* [System REST-Services](#system-rest-services)
 
 ## Einleitung
 
 REST-Services bestehen aus benutzerdefinierten [Funktionen](#funktionen), die über ein Mapping per HTTP-Request aufgerufen werden können.
 Der [Zugriff](#berechtigungen) auf REST-Services kann über eine rollenbasierte Rechteverwaltung eingeschränkt werden.
 
-//TODO: vordefinierte Services
+Neben den benutzerdefinierten Services stehen auch vordefinierte [System REST-Services](#system-rest-services) zur Verfügung.
 
 ## REST-Service erstellen
 
@@ -66,3 +67,44 @@ Der Zugriff auf REST-Services kann auf bestimmte Rollen eingeschränkt werden.
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/rest/rest_permission.png]]
 
 Solange noch keine Berechtigungen vergeben wurden, sind alle Rollen berechtigt.
+
+## System REST-Services ##
+
+Folgende System REST-Services stehen zur Verfügung:
+
+### Entity - Service ###
+
+Der Entity-Service liefert Informationen über die Metadaten von Entitäten.
+
+| Meth. | URL                      |Parameter      | Beschreibung |
+|-------|--------------------------|---------------|--------------|
+| GET   | `/seed/rest/entity`      |               | liefert Liste der Metadaten aller Entitäten |
+| GET   | `/seed/rest/entity/<id>` | `<id>` = ID der Entität | liefert Metadaten einer Entität |
+
+### Filter - Service ###
+
+Der Filter-Service liefert Informationen über die Metadaten von Filtern.
+
+| Meth. | URL                      |Parameter      | Beschreibung |
+|-------|--------------------------|---------------|--------------|
+| GET   | `/seed/rest/filter`      |               | liefert Liste der Metadaten aller Filter |
+| GET   | `/seed/rest/filter/<id>` | `<id>` = ID des Filters | liefert Metadaten eines Filters |
+
+### Transformations - Service ###
+
+Der Transformations-Service liefert Informationen über die Metadaten von Transformtionen.
+
+| Meth. | URL                      |Parameter      | Beschreibung |
+|-------|--------------------------|---------------|--------------|
+| GET   | `/seed/rest/transform`   |               | liefert Liste der Metadaten aller Transformationen |
+| GET   | `/seed/rest/transform/<id>` | `<id>` = ID der Transformation | liefert Metadaten einer Transformation |
+
+### Job - Service ###
+
+Der Job-Service liefert Informationen über die Metadaten von Jobs. Zusätzlich besteht die Möglichkeit, einen Job per REST-Aufruf zu starten.
+
+| Meth. | URL                      |Parameter      | Beschreibung |
+|-------|--------------------------|---------------|--------------|
+| GET   | `/seed/rest/job`          |               | liefert Liste der Metadaten aller Jobs |
+| GET   | `/seed/rest/job/<id>`     | `<id>` = ID des Jobs | liefert Metadaten eines Jobs |
+| POST  | `/seed/rest/job/<id>/run` | `<id>` = ID des Jobs | startet Jobs mit der angegebenen ID |
