@@ -107,4 +107,14 @@ Der Job-Service liefert Informationen über die Metadaten von Jobs. Zusätzlich 
 |-------|--------------------------|---------------|--------------|
 | GET   | `/seed/rest/job`          |               | liefert Liste der Metadaten aller Jobs |
 | GET   | `/seed/rest/job/<id>`     | `<id>` = ID des Jobs | liefert Metadaten eines Jobs |
-| POST  | `/seed/rest/job/<id>/run` | `<id>` = ID des Jobs | startet Jobs mit der angegebenen ID |
+| POST  | `/seed/rest/job/<id>/run` | `<id>` = ID des Jobs | startet Job mit der angegebenen ID |
+
+### Objekt - Service ###
+
+Der Objekt-Service liefert im Gegensatz zu den anderen System-Services keine Informationen zu Metadaten, sondern die konkreten Entitäten-Objekte.
+
+| Meth. | URL                       |Parameter                    | Beschreibung |
+|-------|---------------------------|-----------------------------|--------------|
+| GET   | `/seed/rest/object/<name>`| `<name>` = Name der Entität | liefert Liste aller Objekte einer Entität |
+| GET   | `/seed/rest/object/<name>/<id>`| `<name>` = Name der Entität<br/> `<id>` = ID des Objekts | liefert das Objekt mit dem angegebenen Entitäten-Namen und der angegebenen ID|
+| GET   | `/seed/rest/object/<name>/filter/<id>`| `<name>` = Name der Entität<br/> `<id>` = ID des Filters | liefert Liste aller Objekte mit dem angegebenen Entitäten-Namen, gefiltert durch den Filter mit der angegebenen ID|
