@@ -5,13 +5,14 @@
 * [Funktionen](#funktionen)
 * [Berechtigungen](#berechtigungen)
 * [System REST-Services](#system-rest-services)
+* [Objekt-Service](#objekt---service)
 
 ## Einleitung
 
 REST-Services bestehen aus benutzerdefinierten [Funktionen](#funktionen), die über ein Mapping per HTTP-Request aufgerufen werden können.
 Der [Zugriff](#berechtigungen) auf REST-Services kann über eine rollenbasierte Rechteverwaltung eingeschränkt werden.
 
-Neben den benutzerdefinierten Services stehen auch vordefinierte [System REST-Services](#system-rest-services) zur Verfügung.
+Neben den benutzerdefinierten Services stehen auch vordefinierte [System REST-Services](#system-rest-services) zur Verfügung. Zur Abfrage konkreter Objekte dient der [Objekt-Service](#objekt---service) 
 
 ## REST-Service erstellen
 
@@ -39,7 +40,7 @@ Es können belibig viele Parameter übergeben weden.
 
 ## Funktionen ##
 
-Funktionen stellen eigenständige Java-Klassen dar, die das Interface `RestFunction` implementieren und deren `call` Methode bei bei einem HTTP-Request, der dem angegebenen Mapping entspricht, aufgerufen wird.
+Funktionen stellen eigenständige Java-Klassen dar, die das Interface `RestFunction` implementieren und deren `call` Methode bei einem HTTP-Request, der der angegebenen Http-Methode und Mapping entspricht, aufgerufen wird.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/rest/rest_function.png]]
 
@@ -115,6 +116,12 @@ Der Objekt-Service liefert im Gegensatz zu den anderen System-Services keine Inf
 
 | Meth. | URL                       |Parameter                    | Beschreibung |
 |-------|---------------------------|-----------------------------|--------------|
-| GET   | `/seed/rest/object/<name>`| `<name>` = Name der Entität | liefert Liste aller Objekte einer Entität |
+| GET   | `/seed/rest/object/<name>`| `<name>` = Name der Entität | liefert Liste aller Objekte einer Entität mit dem angegebenen Entitäten-Namen |
 | GET   | `/seed/rest/object/<name>/<id>`| `<name>` = Name der Entität<br/> `<id>` = ID des Objekts | liefert das Objekt mit dem angegebenen Entitäten-Namen und der angegebenen ID|
 | GET   | `/seed/rest/object/<name>/filter/<id>`| `<name>` = Name der Entität<br/> `<id>` = ID des Filters | liefert Liste aller Objekte mit dem angegebenen Entitäten-Namen, gefiltert durch den Filter mit der angegebenen ID|
+| POST  | `/seed/rest/object/<name>`| `<name>` = Name der Entität | erstellt ein neues Objekt der Entität mit dem angegebenen Namen |
+| POST  | `/seed/rest/object/<name>/<id>`| `<name>` = Name der Entität<br/> `<id>` = ID des Objekts | aktualisiert das Objekt mit dem angegebenen Entitäten-Namen und der angegebenen ID| 
+| POST  | `/seed/rest/object/<name>/<id>/status/<statusid>`| `<name>` = Name der Entität<br/> `<id>` = ID des Objekts<br/> `<statusid>` = ID des Status | führt Statusübergang des Objekts mit dem angegebenen Entitäten-Namen und der Objekt-ID in den Status mit der angegebenen Status-ID durch |
+| POST  | `/seed/rest/object/<name>/<id>/transform/<transformid>`| `<name>` = Name der Entität<br/> `<id>` = ID des Objekts<br/> `<transformid>` = ID der Transformation | liefert das Ergebnis der Transformation mit der angegebenen Transformations-ID des Objekts mit dem angegebenen Entitäten-Namen und der Objekt-ID|
+| POST  | `/seed/rest/object/<name>/<id>/function/<functionid>`| `<name>` = Name der Entität<br/> `<id>` = ID des Objekts<br/> `<functionid>` = ID der Funktion | liefert das Ergebnis der Funktion mit der angegebenen Funktions-ID des Objekts mit dem angegebenen Entitäten-Namen und der Objekt-ID|
+| DELETE| `/seed/rest/object/<name>/<id>`| `<name>` = Name der Entität<br/> `<id>` = ID des Objekts | löscht das Objekt mit dem angegebenen Entitäten-Namen und der angegebenen Objekt-ID|
