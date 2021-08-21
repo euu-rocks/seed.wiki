@@ -114,9 +114,9 @@ Der Job-Service liefert Informationen über die Metadaten von Jobs. Zusätzlich 
 
 ### Objekt - Service ###
 
-Der Objekt-Service liefert im Gegensatz zu den anderen System-Services keine Informationen zu Metadaten, sondern die konkreten Entitäten-Objekte.
+Der Objekt-Service liefert Entitäten-Objekte. Zusätzlich können Filter, Funktionen und Transformationen angewendet sowie Statusübergänge durchgeführt werden. Das Löschen einzelner Objekte ist ebenso möglich.
 
-| Meth. | URL                       |Parameter                    | Beschreibung |
+| Methode| URL                       |Parameter                    | Beschreibung |
 |-------|---------------------------|-----------------------------|--------------|
 | GET   | `/seed/rest/object/<name>`| `<name>` = Name der Entität | liefert Liste aller Objekte einer Entität mit dem angegebenen Entitäten-Namen |
 | GET   | `/seed/rest/object/<name>/<id>`| `<name>` = Name der Entität<br/> `<id>` = ID des Objekts | liefert das Objekt mit dem angegebenen Entitäten-Namen und der angegebenen ID|
@@ -126,4 +126,4 @@ Der Objekt-Service liefert im Gegensatz zu den anderen System-Services keine Inf
 | POST  | `/seed/rest/object/<name>/<id>/status/<statusid>`| `<name>` = Name der Entität<br/> `<id>` = ID des Objekts<br/> `<statusid>` = ID des Status | führt Statusübergang des Objekts mit dem angegebenen Entitäten-Namen und der Objekt-ID in den Status mit der angegebenen Status-ID durch |
 | POST  | `/seed/rest/object/<name>/<id>/transform/<transformid>`| `<name>` = Name der Entität<br/> `<id>` = ID des Objekts<br/> `<transformid>` = ID der Transformation | liefert das Ergebnis der Transformation mit der angegebenen Transformations-ID des Objekts mit dem angegebenen Entitäten-Namen und der Objekt-ID|
 | POST  | `/seed/rest/object/<name>/<id>/function/<functionid>`| `<name>` = Name der Entität<br/> `<id>` = ID des Objekts<br/> `<functionid>` = ID der Funktion | liefert das Ergebnis der Funktion mit der angegebenen Funktions-ID des Objekts mit dem angegebenen Entitäten-Namen und der Objekt-ID|
-| DELETE| `/seed/rest/object/<name>/<id>`| `<name>` = Name der Entität<br/> `<id>` = ID des Objekts | löscht das Objekt mit dem angegebenen Entitäten-Namen und der angegebenen Objekt-ID|
+| DELETE| `/seed/rest/object/<name>/<id>`| `<name>` = Name der Entität<br/> `<id>` = ID des Objekts | löscht das Objekt mit dem angegebenen Entitäten-Namen und der angegebenen Objekt-ID.|
