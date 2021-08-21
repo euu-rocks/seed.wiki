@@ -38,6 +38,8 @@ Beispiel: `/seed/rest/<service-mapping>/funktions-mapping>/parameter1/parameter2
 
 Es können belibig viele Parameter übergeben weden.
 
+Informationen zum Aufruf von [System REST-Services](#system-rest-services) finden Sie [hier](#system-rest-services).
+
 ## Funktionen ##
 
 Funktionen stellen eigenständige Java-Klassen dar, die das Interface `RestFunction` implementieren und deren `call` Methode bei einem HTTP-Request, der der angegebenen Http-Methode und Mapping entspricht, aufgerufen wird.
