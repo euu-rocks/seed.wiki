@@ -2,6 +2,7 @@
 * [Filter erstellen](#filter-erstellen)
 * [Filterkriterien](#filterkriterien)
 * [HQL-Abfrage](#hql-abfrage)
+* [Berechtigungen](#berechtigungen)
 
 ## Einleitung ##
 
@@ -37,3 +38,10 @@ Der **Wert** bezeichnet den Vergleichswert. Die Art des Wertes und damit das Ein
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/filter/filter_hql.png]]
 
+## Berechtigungen ##
+
+Der Zugriff auf Filter kann auf bestimmte Rollen eingeschränkt werden.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/filter/filter_permission.png]]
+
+Solange noch keine Berechtigungen vergeben wurden, sind alle Rollen berechtigt.
