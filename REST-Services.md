@@ -36,7 +36,7 @@ Darauf folgt das Service-Mapping sowie das Funktions-Mapping. Alle weiteren Pfad
 
 Beispiel: `/seed/rest/<service-mapping>/funktions-mapping>/parameter1/parameter2`
 
-Es können belibig viele Parameter übergeben weden.
+Es können beliebig viele Parameter übergeben weden.
 
 Informationen zum Aufruf von [System REST-Services](#system-rest-services) finden Sie [hier](#system-rest-services).
 
