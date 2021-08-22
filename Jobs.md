@@ -21,7 +21,7 @@ Unter dem Menüpunkt Administration / Jobs wird über die Schaltfläche **Neuer 
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/task/task_edit.png]]
 
-Der **Name** bezeichnet den eindeutigen Namen der Entitiät. Bestimmte Buchstaben wie z.B. Sonderzeichen dürfen nicht Bestansteil eines Tabellennamens sein. Intern wird deshalb ein gefilteter Name verwendet.
+Der **Name** bezeichnet den eindeutigen Namen des Jobs. Bestimmte Buchstaben wie z.B. Sonderzeichen dürfen nicht Bestansteil eines Namens sein. Intern wird deshalb ein gefilteter Name verwendet.
 
 Die **Startzeit** bezeichnet das Datum und die Zeit der ersten Ausführung des Jobs.
 
