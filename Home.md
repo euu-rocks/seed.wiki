@@ -6,6 +6,7 @@ Welcome to the seed wiki!
 * [[Import / Export|Import - Export]]
 * [[Datenbankelemente|Datenbankelemente]]
 * [[Abfragen|Abfragen]]
+* [[Reporte|Reporte]]
 * [[Jobs|Jobs]]
 * [[REST Services|REST Services]]
 
