@@ -201,7 +201,7 @@ Solange noch keine Berechtigung vergeben wurde, sind alle Rollen berechtigt, den
 
 ## Berechtigungen ##
 
-Der Zugriff auf Enitäten kann auf bestimmte Rollen eingeschränkt werden.
+Der Zugriff auf Entitäten kann auf bestimmte Rollen eingeschränkt werden.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_permission.png]]
 
