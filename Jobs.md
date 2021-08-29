@@ -33,6 +33,18 @@ Jobs können **aktiv** oder inaktiv sein. Inaktive Jobs werden nicht durch die Z
 
 Jede Ausführung eines Jobs wird im Reiter **Job-Läufe** protokolliert. Dabei wird die Start- und Endzeit des Jobs sowie das Ergebnis vermerkt. Zusätzliche Log-Ausgaben des Jobs werden beim Anklicken des Job-Laufs rechts unter **Logs** dargestellt.  
 
+### Quellcode
+
+Über die Schaltfläche **Quellcode bearbeiten** kann der Quellcode des Jobs aufgerufen werden.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/task/task_edit_code.png]]
+
+Durch **Kompilieren** kann der Quellcode testweise kompiliert werden. Treten dabei Fehler auf, werden diese im unteren Teil des Fensters angezeigt.
+
+Durch **Änderungen verwerfen** werden alle Änderung am Quelltext seit dem Öffnen des Dialogs rückgängig gemacht.
+
+Durch **Übernehmen** werden die Änderungen übernommen und der Dialog geschlossen. Vorher wird der Quelltext testweise kompiliert. Treten dabei Fehler auf, wird der Dialog nicht geschlossen.
+
 ## Parameter
 
 Durch Parameter kann die Job-Ausführung gesteuert werden, ohne den Quellcode zu ändern.
