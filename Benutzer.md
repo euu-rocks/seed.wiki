@@ -4,7 +4,8 @@
 
 ## Einleitung
 
-Für jeden Anwender des Systems muß ein Benutzer-Konto erstellt werden. Benutzer können Rollen zugewiesen werden, die sie zu bestimmten Aktionen berechtigen und den Zugriff auf bestimmte Objekte wie z.B Entitäten oder Jobs ermöglichen. 
+Für jeden Anwender des Systems muß ein Benutzer-Konto erstellt werden. 
+Einem Benutzer können beliebig viele [Rollen](#Rollen) zugewiesen werden.
 
 ## Benutzer erstellen
 
@@ -20,7 +21,11 @@ Der Benutzer ``seed`` ist der vom System bei der Installation angelegte default 
 
 Der **Benutzername** dient zur eindeutigen Identifizierung eines Benutzers.
 
-Die **E-Mail**-Adresse wird z.B. für Job[Benachrichtigungen](#benachrichtigungen) verwendet.
+Die **E-Mail**-Adresse wird z.B. für [[Job|Jobs]]-Benachrichtigungen verwendet.
+
+### Rollen
+
+Benutzer können Rollen zugewiesen werden, die sie zu bestimmten Aktionen berechtigen und den Zugriff auf bestimmte Objekte wie z.B Entitäten oder Jobs ermöglichen. 
 
 
 
