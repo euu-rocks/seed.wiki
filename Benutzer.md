@@ -8,12 +8,19 @@ Für jeden Anwender des Systems muß ein Benutzer-Konto erstellt werden. Benutze
 
 ## Benutzer erstellen
 
-Unter dem Menüpunkt Administration / Benutzer wird über die Schaltfläche **Neuer Benutzer** ein neuer Benutzer-Konto erstellt.
+Unter dem Menüpunkt Administration / Benutzer wird über die Schaltfläche **Neuer Benutzer** ein neues Benutzer-Konto erstellt.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/user/user_create.png]]
 
-Der Benutzer ``seed`` ist der vom System bei der Installation angelegt default Benutzer.
+Der Benutzer ``seed`` ist der vom System bei der Installation angelegte default Benutzer.
 
 ## Benutzer bearbeiten
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/user/user_edit.png]]
+
+Der **Benutzername** dient zur eindeutigen Identifizierung eines Benutzers.
+
+Die **E-Mail**-Adresse wird z.B. für Job[Benachrichtigungen](#benachrichtigungen) verwendet.
+
+
+
