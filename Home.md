@@ -10,4 +10,5 @@ Welcome to the seed wiki!
 * [[Jobs|Jobs]]
 * [[REST Services|REST Services]]
 * [[Benutzer|Benutzer]]
+* [[Rollen|Rollen]]
 
