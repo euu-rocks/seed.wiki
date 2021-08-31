@@ -25,7 +25,7 @@ Die **E-Mail**-Adresse wird z.B. für [[Job|Jobs]]-Benachrichtigungen verwendet.
 
 ### Rollen
 
-Benutzer können Rollen zugewiesen werden, die sie zu bestimmten Aktionen berechtigen und den Zugriff auf bestimmte Objekte wie z.B Entitäten oder Jobs ermöglichen. 
+Benutzer können [[Rollen|Rollen]] zugewiesen werden, die sie zu bestimmten Aktionen berechtigen und den Zugriff auf bestimmte Objekte wie z.B Entitäten oder Jobs ermöglichen. 
 
 
 
