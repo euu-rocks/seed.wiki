@@ -8,6 +8,7 @@ Welcome to the seed wiki!
 * [[Abfragen|Abfragen]]
 * [[Reporte|Reporte]]
 * [[Quellcode|Quellcode]]
+* [[Bibliotheken|Bibliotheken]]
 * [[Jobs|Jobs]]
 * [[REST Services|REST Services]]
 * [[Benutzer|Benutzer]]
