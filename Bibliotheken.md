@@ -20,6 +20,6 @@ Der **Name** bezeichnet den eindeutigen Namen der Bibliothek.
 
 Über die Pfeil-Schaltfläche der **Datei** kann eine JAR-Datei hochgeladen werden. Über die Kreuz-Schaltfläche wird die Datei wieder entfernt. Wenn noch kein Name angegeben wurde, wird dieser aus dem Dateinamen der JAR-Datei extrahiert. 
 
-Die **Reihenfolge** bezeichnet eine optionale Zahl, die die Reihenfolge der Definition der Bibliotheken bestimmt. Dies ist wichtig, wenn einige Bibliotheken von anderen Bibliotheken abhängen.
+Die **Reihenfolge** bezeichnet eine optionale Zahl, die die Reihenfolge der Definition der Bibliotheken bestimmt. Dies ist wichtig, wenn einige Bibliotheken von anderen Bibliotheken abhängen. Je kleiner die Zahl, desto früher wird die Bibliothek dem Classpath hinzugefügt.
 
 
