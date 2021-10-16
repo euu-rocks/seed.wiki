@@ -3,6 +3,8 @@
 * [Modul bearbeiten](#modul-bearbeiten)
 * [Elemente zuweisen](#elemente-zuweisen)
 * [Parameter](#parameter)
+* [Modul exportieren](#modul-exportieren)
+* [Modul importieren](#modul-importieren)
 
 ## Einleitung
 
@@ -35,3 +37,23 @@ Die Auswahl oder Abwahl eines Elements erfolgt durch Ziehen per drag & drop in d
 Im Reiter **Parameter** können modulspezifische Parameter definiert werden. Diese können dann in Funktionen und Jobs verwendet werden, wenn die entsprechenden Elemente Teil des Moduls sind.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/module/module_parameters.png]]
+
+## Modul exportieren
+
+Über die Schaltflächen **Exportieren** kann das Modul exportiert werden.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/module/module_export.png]]
+
+## Modul importieren
+
+Über die Schaltflächen **Importieren** kann das Modul importiert werden. Nach Auswahl der Datei erscheint zunächst eine Vorschau des Imports.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/module/module_import.png]]
+
+Eine Übersicht zeigt die Anzahl aller neu angelegten, aktualisierten und gelöschten Objekten.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/module/module_import_changes.png]]
+
+In den verschiedenen Reitern findet sich eine Detailansicht der konkreten Objekte und der Art der Änderung.
+
+Durch Klick auf den Button **Importieren** wird das Modul dann importiert. Der Vorgang kann hier aber auch abgebrochen werden.
