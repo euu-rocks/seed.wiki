@@ -27,14 +27,15 @@ Unter dem Menüpunkt Administration / Entitäten wird über die Schaltfläche **
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_create.png]]
 
-Im anschließenden Dialog muß ein **Name** für die Entität gewählt werden. Zusätzlich kann durch die Option **automatisches Formaular** ein Formular zur Anzeige und Bearbeitung der Entität erzeugt werden.
+Im anschließenden Dialog muß ein **Name** für die Entität gewählt werden. 
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_create_dialog.png]]
 
-Über die Schaltfläche **Neues Feld** werden neue Felder angelegt. 
-Nachdem alle Felder angelegt wurden wird die Entität über die Schaltfläche **Speichern** gespeichert.
+Eine **generische Entität** ist eine Muster-Entität, auf der andere Entitäten basieren können. Generische Entitäten repräsentieren keine Datenbank-Tabellen, so das keine konkreten Objekte der Entität erzeugt werden können.
 
-[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_created.png]]
+Eine **Modul-Entität** wird automatisch mit einem Modul im- und exportiert. Sie dient zur Definition von Stammdaten u.ä.
+
+Durch die Option **automatische Formular** wird ein automatische Formular zur Anzeige erzeugt.
 
 ## Entität bearbeiten ##
 
