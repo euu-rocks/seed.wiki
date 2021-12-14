@@ -87,8 +87,6 @@ Feldinhalte, für deren Felder die **Volltextsuche** aktiviert ist, werden über
 
 ### Datentypen ###
 
-Seed unterstützt alle Datentypen, die auch in Liquibase unterstützt werden.
-
 | Datentyp            | Java-Typ   | Liquibase-Typ     | DB-Typ (postgres) |
 |---------------------|------------|-------------------|-------------------|
 | Automatische Nummer | String     | VARCHAR           | varchar           |
