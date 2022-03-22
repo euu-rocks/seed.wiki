@@ -33,9 +33,9 @@ Im anschließenden Dialog muß ein **Name** für die Entität gewählt werden.
 
 Eine **generische Entität** ist eine Muster-Entität, auf der andere Entitäten basieren können. Generische Entitäten repräsentieren keine Datenbank-Tabellen, so das keine konkreten Objekte der Entität erzeugt werden können.
 
-Eine **Modul-Entität** wird automatisch mit einem Modul im- und exportiert. Sie dient zur Definition von Stammdaten u.ä.
+Datenobjekte von **Stammdaten**-Entitäten sind Bestandteil eines Moduls und werden mit diesem im- und exportiert.
 
-Durch die Option **automatische Formular** wird ein automatische Formular zur Anzeige erzeugt.
+Durch die Option **automatisches Formular** wird ein automatisches Formular zur Anzeige erzeugt. Atomatische Formulare werden bei jeder Änderung der Entität aktualisiert.
 
 ## Entität bearbeiten ##
 
@@ -110,13 +110,19 @@ Durch Feldgruppen können Felder zu logischen Einheiten zusammengefasst werden. 
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_fieldgroup.png]]
 
+Der **Name** bezeichnet den eindeutigen Namen der Feldgruppe.
+
 ## Unterobjekte ##
 
-Als Unterobjekte können andere Entitäten definiert werden, die ein Referenzfeld auf die übergeordnete Entität besitzen.
+Als Unterobjekte können andere Entitäten definiert werden, die ein Referenzfeld auf die übergeordnete Entität besitzen. Unterobjekte stehen als Listen zur Verfügung und werden z.B. in Unterformularen verwendet.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_nested.png]]
 
-Unterobjekte werden z.B. in Unterformularen verwendet.
+Der **Name** bezeichnet den eindeutigen Namen des Unterobjekts.
+
+Das **Unterobjekt** bezeichnet die Unterobjekt-Entität.
+
+Das **Referenz-Feld** bezeichnet das Feld der Unterobjekt-Entität, das auf die Haupt-Entität referenziert.
 
 ## Funktionen ##
 
