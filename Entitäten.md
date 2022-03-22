@@ -4,6 +4,7 @@
 * [Felder](#felder)
 * [Feldgruppen](#feldgruppen)
 * [Unterobjekte](#unterobjekte)
+* [Beziehungen](#beziehungen)
 * [Funktionen](#funktionen)
 * [Callback-Funktionen](#callback-funktionen)
 * [Statusmodell](#statusmodell)
@@ -11,11 +12,13 @@
 
 ## Einleitung
 
-Entitäten sind Datenobjekte, die in einer **Datenbank-Tabelle** gespeichert werden. Sie stehen zusätzlich als generierte **Java-Klasse** zur Verfügung, um sie in Formularen darzustellen und in [Funktionen](#funktionen), [Callback-Funktionen](#callback-funktionen) und Jobs über die API anzusprechen. Der [Zugriff](#berechtigungen) auf Entitäten kann über eine rollenbasierte Rechteverwaltung eingeschränkt werden.
+Entitäten repräsentieren Datenobjekte, die in **Datenbank-Tabellen** gespeichert werden. Sie stehen zusätzlich als generierte **Java-Klasse** zur Verfügung, um sie in Formularen darzustellen und in [Funktionen](#funktionen), [Callback-Funktionen](#callback-funktionen) und Jobs über die API anzusprechen. Der [Zugriff](#berechtigungen) auf Entitäten kann über eine rollenbasierte Rechteverwaltung eingeschränkt werden.
 
 Entitäten bestehen aus [Feldern](#felder) verschiedener [Datentypen](#datentypen), denen [Feldgruppen](#feldgruppen) zugeordnet werden können. Für jedes Feld können beliebiege Einschränkungen bezüglich Sicht- und Editierbarkeit definiert werden. 
 
 Entitäten können über [Unterobjekte](#unterobjekte) verfügen, die als Listen in der Java-Klasse zur Verfügung stehen.
+
+Entitäten können [Beziehungen](#beziehungen) zu anderen Entitäten haben. Diese werden über intern verwaltete m:n-Relationen abgebildet. Die in Beziehung stehenden Objekte stehen als Listen in der Java-Klasse zur Verfügung.
 
 Entitäten können über ein [Statutsmodell](#statusmodell) verfügen. Statusmodelle bestehen aus einer Menge von Status und [Statusübergängen](#statusübergang) zwischen diesen. Statusübergänge können benutzerdefinierte Aktionen auslösen. 
 
@@ -123,6 +126,16 @@ Der **Name** bezeichnet den eindeutigen Namen des Unterobjekts.
 Das **Unterobjekt** bezeichnet die Unterobjekt-Entität.
 
 Das **Referenz-Feld** bezeichnet das Feld der Unterobjekt-Entität, das auf die Haupt-Entität referenziert.
+
+## Beziehungen ##
+
+Beziehungen stellen m:n-Relationen zu anderen Entitäten dar. Im Gegensatz zu [Unterobjekten](#unterobjekte) muß die andere Entität kein Referenzfeld zur aktuellen Enität besitzen. Die Daten der m:n-Relation werden automatisch in einer internen Tabelle verwaltet. Beziehungs-Entitäten stehen als Listen zur Verfügung.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_relation.png]]
+
+Der **Name** bezeichnet den eindeutigen Namen der Beziehung.
+
+Die **zugeordnete Entität** ist die Entität, zu der eine em:n-Relation erstellt wird.
 
 ## Funktionen ##
 
