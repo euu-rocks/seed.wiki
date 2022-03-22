@@ -18,7 +18,7 @@ Entitäten bestehen aus [Feldern](#felder) verschiedener [Datentypen](#datentype
 
 Entitäten können [Unterobjekte](#unterobjekte) haben, deren Entität ein Referenzfeld auf die übergeordnete Entität besitzt. Sie stehen als Liste in der Java-Klasse zur Verfügung.
 
-Entitäten können [Beziehungen](#beziehungen) zu anderen Entitäten haben. Diese werden über intern verwaltete m:n-Relationen abgebildet. Die in Beziehung stehenden Objekte stehen als Liste in der Java-Klasse zur Verfügung.
+Entitäten können [Beziehungen](#beziehungen) zu anderen Entitäten haben. Diese werden über intern verwaltete n : m - Relationen abgebildet. Die in Beziehung stehenden Objekte stehen als Liste in der Java-Klasse zur Verfügung.
 
 Entitäten können über ein [Statutsmodell](#statusmodell) verfügen. Statusmodelle bestehen aus einer Menge von Status und [Statusübergängen](#statusübergang) zwischen diesen. Statusübergänge können benutzerdefinierte Aktionen auslösen. 
 
@@ -129,13 +129,13 @@ Das **Referenz-Feld** bezeichnet das Feld der Unterobjekt-Entität, das auf die 
 
 ## Beziehungen ##
 
-Beziehungen stellen m:n-Relationen zu anderen Entitäten dar. Im Gegensatz zu [Unterobjekten](#unterobjekte) muß die andere Entität kein Referenzfeld zur aktuellen Enität besitzen. Die Daten der m:n-Relation werden automatisch in einer internen Tabelle verwaltet. Beziehungs-Entitäten stehen als Listen zur Verfügung.
+Beziehungen stellen n : m - Relationen zu anderen Entitäten dar. Im Gegensatz zu [Unterobjekten](#unterobjekte) muß die andere Entität kein Referenzfeld zur aktuellen Enität besitzen. Die Daten der n : m - Relation werden automatisch in einer internen Tabelle verwaltet. Beziehungs-Entitäten stehen als Listen zur Verfügung.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_relation.png]]
 
 Der **Name** bezeichnet den eindeutigen Namen der Beziehung.
 
-Die **zugeordnete Entität** ist die Entität, zu der eine em:n-Relation erstellt wird.
+Die **zugeordnete Entität** ist die Entität, zu der eine n : m - Relation erstellt wird.
 
 ## Funktionen ##
 
