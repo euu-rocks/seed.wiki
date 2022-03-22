@@ -129,7 +129,7 @@ Das **Referenz-Feld** bezeichnet das Feld der Unterobjekt-Entität, das auf die 
 
 ## Beziehungen ##
 
-Beziehungen stellen n : m - Relationen zu anderen Entitäten dar. Im Gegensatz zu [Unterobjekten](#unterobjekte) muß die andere Entität kein Referenzfeld zur aktuellen Enität besitzen. Die Daten der n : m - Relation werden automatisch in einer internen Tabelle verwaltet. Beziehungs-Entitäten stehen als Listen zur Verfügung.
+Beziehungen stellen n : m - Relationen zu anderen Entitäten dar. Im Gegensatz zu [Unterobjekten](#unterobjekte) muß die zugeordnete Entität kein Referenzfeld zur aktuellen Entität besitzen. Die Daten der n : m - Relation werden automatisch in einer internen Tabelle verwaltet. Die Beziehungs-Datenobjekte stehen als Liste in der Java-Klasse zur Verfügung.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_relation.png]]
 
