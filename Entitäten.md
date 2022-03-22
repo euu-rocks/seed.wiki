@@ -16,9 +16,9 @@ Entitäten repräsentieren Datenobjekte, die in **Datenbank-Tabellen** gespeiche
 
 Entitäten bestehen aus [Feldern](#felder) verschiedener [Datentypen](#datentypen), denen [Feldgruppen](#feldgruppen) zugeordnet werden können. Für jedes Feld können beliebiege Einschränkungen bezüglich Sicht- und Editierbarkeit definiert werden. 
 
-Entitäten können über [Unterobjekte](#unterobjekte) verfügen, die als Listen in der Java-Klasse zur Verfügung stehen.
+Entitäten können [Unterobjekte](#unterobjekte) haben, deren Entität ein Referenzfeld auf die übergeordnete Entität besitzt. Sie stehen als Liste in der Java-Klasse zur Verfügung.
 
-Entitäten können [Beziehungen](#beziehungen) zu anderen Entitäten haben. Diese werden über intern verwaltete m:n-Relationen abgebildet. Die in Beziehung stehenden Objekte stehen als Listen in der Java-Klasse zur Verfügung.
+Entitäten können [Beziehungen](#beziehungen) zu anderen Entitäten haben. Diese werden über intern verwaltete m:n-Relationen abgebildet. Die in Beziehung stehenden Objekte stehen als Liste in der Java-Klasse zur Verfügung.
 
 Entitäten können über ein [Statutsmodell](#statusmodell) verfügen. Statusmodelle bestehen aus einer Menge von Status und [Statusübergängen](#statusübergang) zwischen diesen. Statusübergänge können benutzerdefinierte Aktionen auslösen. 
 
