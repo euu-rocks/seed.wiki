@@ -1,1 +1,22 @@
+:imagesdir: https://raw.githubusercontent.com/wiki/euu-rocks/seed/external-tools-howtos/Dateierweiterung
+
 Konfiguration von Dateierweiterungen anzeigen
+
+= Howto: Dateierweiterung anzeigen
+
+Geben Sie im Suchfeld auf der Taskleiste Explorer ein, und wählen Sie in den Suchergebnissen Explorer aus.
+
+Aktivieren Sie im Datei-Explorer unter Ansicht in der Gruppe Ein-/Ausblenden das Kontrollkästchen Dateinamenerweiterungen.
+
+Explorer: 
+image::dateierweiterung-einblenden.png
+
+Weitere Möglichkeit: Explorer->Ansicht->Optionen->Ansicht->Häkchen bei "Erweiterungen bei bekannten Datentypen ausblenden" entfernen.
+
+
+image::5.PNG[:Explorer]
+
+
+Zur Info (Auffrischung):
+
+https://www.heise.de/tipps-tricks/Dateiendungen-im-Ueberblick-4424386.html
