@@ -1,5 +1,6 @@
-Welcome to the seed wiki!
+# Welcome to the seed wiki!
 
+## Seed Dokumentation
 * [[Entitäten|Entitäten]]
 * [[Filter|Filter]]
 * [[Transformationen|Transformationen]]
@@ -14,4 +15,7 @@ Welcome to the seed wiki!
 * [[Benutzer|Benutzer]]
 * [[Rollen|Rollen]]
 * [[Module|Module]]
+
+## Developer Tools Howtos
+* [[Maven Installation|Maven Installation]]
 
