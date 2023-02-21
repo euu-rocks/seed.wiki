@@ -12,9 +12,9 @@
 
 ## Einleitung
 
-Entitäten repräsentieren Datenobjekte, die in **Datenbank-Tabellen** gespeichert werden. Sie stehen zusätzlich als generierte **Java-Klasse** zur Verfügung, um sie in Formularen darzustellen und in [Funktionen](#funktionen), [Callback-Funktionen](#callback-funktionen) und Jobs über die API anzusprechen. Der [Zugriff](#berechtigungen) auf Entitäten kann über eine rollenbasierte Rechteverwaltung eingeschränkt werden.
+Entitäten repräsentieren Datenobjekte, die in **Datenbank-Tabellen** gespeichert werden. Sie stehen zusätzlich als generierte **Java-Klasse** zur Verfügung, um sie in Formularen darzustellen und in [Funktionen](#funktionen), [Callback-Funktionen](#callback-funktionen) und Jobs über die API anzusprechen. Der [Zugriff](#berechtigungen) auf Entitäten kann über eine rollen-basierte Rechteverwaltung eingeschränkt werden.
 
-Entitäten bestehen aus [Feldern](#felder) verschiedener [Datentypen](#datentypen), denen [Feldgruppen](#feldgruppen) zugeordnet werden können. Für jedes Feld können beliebiege Einschränkungen bezüglich Sicht- und Editierbarkeit definiert werden. 
+Entitäten bestehen aus [Feldern](#felder) verschiedener [Datentypen](#datentypen), denen [Feldgruppen](#feldgruppen) zugeordnet werden können. Für jedes Feld können beliebige Einschränkungen bezüglich Sicht- und Bearbeitbarkeit definiert werden. 
 
 Entitäten können [Unterobjekte](#unterobjekte) haben, deren Entität ein Referenzfeld auf die übergeordnete Entität besitzt. Sie stehen als Liste in der Java-Klasse zur Verfügung.
 
@@ -23,6 +23,8 @@ Entitäten können [Beziehungen](#beziehungen) zu anderen Entitäten haben. Dies
 Entitäten können über ein [Statutsmodell](#statusmodell) verfügen. Statusmodelle bestehen aus einer Menge von Status und [Statusübergängen](#statusübergang) zwischen diesen. Statusübergänge können benutzerdefinierte Aktionen auslösen. 
 
 Es können benutzerdefinierte [Funktionen](#funktionen) oder [Callback-Funktionen](#callback-funktionen) definiert werden, die bei bestimmten [Ereignissen](#ereignisse) aufgerufen werden.
+
+Datenobjekte von Entitäten können **versioniert** werden. Das heisst, dass beim Speichern der vorherige Zustand des Objekts archiviert wird. Die verschiedenen Versionen eines Datenobjekts können in einer Historie eingesehen werden.
 
 ## Entität erstellen
 
