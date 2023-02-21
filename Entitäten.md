@@ -24,6 +24,8 @@ Entitäten können über ein [Statutsmodell](#statusmodell) verfügen. Statusmod
 
 Es können benutzerdefinierte [Funktionen](#funktionen) oder [Callback-Funktionen](#callback-funktionen) definiert werden, die bei bestimmten [Ereignissen](#ereignisse) aufgerufen werden.
 
+Entitäten können einem [Modul](#module) zugeordnet werden.
+
 Entitäten können **versioniert** werden. Dadurch wird beim Speichern eines Datenobjekts dessen vorheriger Zustand archiviert. Die verschiedenen Versionen eines Datenobjekts können in einer Historie eingesehen werden.
 
 ## Entität erstellen
