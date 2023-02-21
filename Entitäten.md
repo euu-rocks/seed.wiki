@@ -48,7 +48,7 @@ Datenobjekte von **Stammdaten**-Entitäten sind Bestandteil eines Moduls und wer
 
 Datenobjekte von Entitäten können **versioniert** werden. Dadurch wird beim Speichern der vorherige Zustand des Objekts archiviert.
 
-Durch die Option **automatisches Formular** wird ein automatisches Formular zur Anzeige erzeugt. Atomatische Formulare werden bei jeder Änderung der Entität aktualisiert.
+Durch die Option **automatisches Formular** wird ein automatisches Formular zur Anzeige erzeugt. Automatische Formulare werden bei jeder Änderung der Entität angepasst.
 
 ## Entität bearbeiten ##
 
@@ -62,7 +62,7 @@ Der **Identifizierer** bezeichnet ein Muster, das zur Darstellung der Entität z
 \
 Der **Tabellenname** bezeichnet den Namen der Datenbank-Tabelle. Wenn kein Tabellenname angegeben wird, verwendet das Sytem einen aus dem Namen hergeleiteten Tabellennamen.
 
-Die **Versionierung** aktiviert die Archivierung historischer Versionen eines Datenobjekts. 
+Die **Versionierung** aktiviert die Archivierung historischer Versionen der Datenobjekte. 
 
 ## Felder ##
 
