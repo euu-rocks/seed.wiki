@@ -62,6 +62,8 @@ Der **Identifizierer** bezeichnet ein Muster, das zur Darstellung der Entität z
 \
 Der **Tabellenname** bezeichnet den Namen der Datenbank-Tabelle. Wenn kein Tabellenname angegeben wird, verwendet das Sytem einen aus dem Namen hergeleiteten Tabellennamen.
 
+Die **Versionierung** aktiviert die Archivierung historischer Versionen eines Datenobjekts. 
+
 ## Felder ##
 
 Felder entsprechen Spalten in einer Datenbank-Tabelle und Objektvariablen in der generierten Java-Klasse.
