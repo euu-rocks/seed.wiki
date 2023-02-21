@@ -24,7 +24,7 @@ Entitäten können über ein [Statutsmodell](#statusmodell) verfügen. Statusmod
 
 Es können benutzerdefinierte [Funktionen](#funktionen) oder [Callback-Funktionen](#callback-funktionen) definiert werden, die bei bestimmten [Ereignissen](#ereignisse) aufgerufen werden.
 
-Datenobjekte von Entitäten können **versioniert** werden. Das heisst, dass beim Speichern der vorherige Zustand des Objekts archiviert wird. Die verschiedenen Versionen eines Datenobjekts können in einer Historie eingesehen werden.
+Entitäten können **versioniert** werden. Dadurch wird beim Speichern eines Datenobjekts dessen vorheriger Zustand archiviert. Die verschiedenen Versionen eines Datenobjekts können in einer Historie eingesehen werden.
 
 ## Entität erstellen
 
@@ -38,7 +38,15 @@ Im anschließenden Dialog muß ein **Name** für die Entität gewählt werden.
 
 Eine **generische Entität** ist eine Muster-Entität, auf der andere Entitäten basieren können. Generische Entitäten repräsentieren keine Datenbank-Tabellen, so das keine konkreten Objekte der Entität erzeugt werden können.
 
+> :warning: Diese Einstellung kann später nicht mehr verändert werden
+
+Ein **Unterobjekt** ist eine Entität, die beim Speichern zusätzlich als [Unterobjekt](#unterobjekte) einer anderen Entität registriert wird. Dazu wird automatisch ein Referenzfeld zu dieser erstellt. Die Hauptentität muß beim Erstellen angegeben werden. 
+
 Datenobjekte von **Stammdaten**-Entitäten sind Bestandteil eines Moduls und werden mit diesem im- und exportiert.
+
+> :warning: Diese Einstellung kann später nicht mehr verändert werden
+
+Datenobjekte von Entitäten können **versioniert** werden. Dadurch wird beim Speichern der vorherige Zustand des Objekts archiviert.
 
 Durch die Option **automatisches Formular** wird ein automatisches Formular zur Anzeige erzeugt. Atomatische Formulare werden bei jeder Änderung der Entität aktualisiert.
 
