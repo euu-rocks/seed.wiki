@@ -58,7 +58,7 @@ Durch die Option **automatisches Formular** wird ein automatisches Formular zur 
 
 Der **Name** bezeichnet den eindeutigen Namen der Entitität. Für die Tabelle und Java-Klasse wird ggf. ein abgewandelter Name verwendet, da dort nicht alle Zeichen erlaubt sind. Dieser interne Name wird als Tooltip über dem Namen angezeigt.\
 \
-Der **Identifizierer** bezeichnet ein Muster, das zur Darstellung der Entität z.B. in Referenzfeldern dient. Feldnamen werden dabei in geschweifte Klammern gesetzt. Wenn kein Identifizierer angegeben wird, verwendet das System einen aus dem Entitätsnamen und dem ersten Autonum- oder Textfeld-Namen hergeleiteten Identifizierer.\
+Der **Identifizierer** bezeichnet ein Muster, das zur Darstellung der Entität z.B. in Referenzfeldern dient. Feldnamen müssen dabei in geschweifte Klammern gesetzt werden. Wenn kein Identifizierer angegeben wird, verwendet das System einen aus dem Entitätsnamen und dem ersten Autonum- oder Textfeld-Namen hergeleiteten Identifizierer.\
 \
 **Basiert auf** bezeichnet den Namen der generischen Entität, wenn diese vorhanden ist. Eine generische Entität ist eine Musterentität, auf der diese Entität basiert.\
 \
