@@ -12,7 +12,7 @@
 
 ## Einleitung
 
-Entitäten repräsentieren Datenobjekte, die in **Datenbank-Tabellen** gespeichert werden. Sie stehen zusätzlich als generierte **Java-Klasse** zur Verfügung, um sie in Formularen darzustellen und in [Funktionen](#funktionen), [Callback-Funktionen](#callback-funktionen) und Jobs über die API anzusprechen. Der [Zugriff](#berechtigungen) auf Entitäten kann über eine rollen-basierte Rechteverwaltung eingeschränkt werden.
+Entitäten repräsentieren Datenobjekte, die in **Datenbank-Tabellen** gespeichert werden. Sie stehen zusätzlich als generierte **Java-Klasse** zur Verfügung, um sie in Formularen darzustellen und in [Funktionen](#funktionen), [Callback-Funktionen](#callback-funktionen) und [[Jobs|Jobs]] über die API anzusprechen. Der [Zugriff](#berechtigungen) auf Entitäten kann über eine [[Rollen|Rollen]]-basierte Rechteverwaltung eingeschränkt werden.
 
 Entitäten bestehen aus [Feldern](#felder) verschiedener [Datentypen](#datentypen), denen [Feldgruppen](#feldgruppen) zugeordnet werden können. Für jedes Feld können beliebige Einschränkungen bezüglich Sicht- und Bearbeitbarkeit definiert werden. 
 
@@ -56,13 +56,13 @@ Durch die Option **automatisches Formular** wird ein automatisches Formular zur 
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_head.png]]
 
-Der **Name** bezeichnet den eindeutigen Namen der Entitiät. Bestimmte Buchstaben wie z.B. Sonderzeichen dürfen nicht Bestansteil eines Tabellennamens sein. Intern wird deshalb ein gefilteter Name verwendet, der als Tooltip über dem Namen angezeigt wird.\
+Der **Name** bezeichnet den eindeutigen Namen der Entitität. Für die Tabelle und Java-Klasse wird ggf. ein abgewandelter Name verwendet, da dort nicht alle Zeichen erlaubt sind. Dieser interne Name wird als Tooltip über dem Namen angezeigt.
 \
 Der **Identifizierer** bezeichnet ein Muster, das zur Darstellung der Entität z.B. in Referenzfeldern dient. Feldnamen werden dabei in geschweifte Klammern gesetzt. Wenn kein Identifizierer angegeben wird, verwendet das System einen aus dem Entitätsnamen und dem ersten Autonum- oder Textfeld-Namen hergeleiteten Identifizierer.\
 \
 **Basiert auf** bezeichnet den Namen der generischen Entität, wenn diese vorhanden ist. Eine generische Entität ist eine Musterentität, auf der diese Entität basiert.\
 \
-Der **Tabellenname** bezeichnet den Namen der Datenbank-Tabelle. Wenn kein Tabellenname angegeben wird, verwendet das Sytem einen aus dem Namen hergeleiteten Tabellennamen.
+Der **Tabellenname** bezeichnet den Namen der Datenbank-Tabelle. Wenn kein Tabellenname angegeben wird, verwendet das System einen aus dem Namen hergeleiteten Tabellennamen.
 
 Die **Versionierung** aktiviert die Archivierung historischer Versionen der Datenobjekte. 
 
@@ -72,9 +72,9 @@ Felder entsprechen Spalten in einer Datenbank-Tabelle und Objektvariablen in der
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_edit.png]]
 
-Der **Feldname** bezeichnet den eindeutigen Namen des Feldes. Bestimmte Buchstaben wie z.B. Sonderzeichen dürfen nicht Bestansteil einer Tabellenspalte sein. Intern wird deshalb ein gefilteter Name verwendet, der als Tooltip über dem Feldnamen angezeigt wird.
+Der **Feldname** bezeichnet den eindeutigen Namen des Feldes. Intern wird ggf. ein abgewandelter Name verwendet, der als Tooltip über dem Feldnamen angezeigt wird.
 
-Der **Spaltenname** bezeichnet den Namen der Datenbank-Tabellenspalte. Wenn kein Spaltenname angegeben wird, verwendet das Sytem einen aus dem Feldnamen hergeleiteten Spaltennamen.
+Der **Spaltenname** bezeichnet den Namen der Datenbank-Tabellenspalte. Wenn kein Spaltenname angegeben wird, verwendet das System einen aus dem Feldnamen hergeleiteten Spaltennamen.
 
 Ein Feld kann einer **Feldgruppe** angehören. [Feldgruppen](#feldgruppen) werden z.B. zum Gruppieren von Feldern in automatischen Layouts verwendet.
 
@@ -82,7 +82,7 @@ Der **Datentyp** definiert den [Datentyp](#datentypen) der Datenbank-Tabellenspa
 
 Die **Länge** definiert die Größe der Datenbank-Tabellenspalte. Wenn kein Wert angegeben wird, verwendet das System einen Standardwert.
 
-**Automatische Nummern** bestehen im einfachsten Fall nur aus einer fortlaufenden Nummer beginnt bei 1. Es kann auch ein anderer **Startwert** angegeben werden sowie ein **Muster**, welches der Zahl vorngestellt wird.
+**Automatische Nummern** bestehen im einfachsten Fall nur aus einer fortlaufenden Nummer beginnt bei 1. Es kann auch ein anderer **Startwert** angegeben werden sowie ein **Muster**, welches der Zahl vorangestellt wird.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_autonum.png]]
 
@@ -90,7 +90,7 @@ Das Muster kann Bestandteile des aktuellen Datums enthalten, z.B. ``{yyyy}`` fü
 
 ### Optionen ###
 
-Ein **Pflichtfeld** bezeichnet ein Feld, das ausgefüllt werden muß. Die entsprechende Datenbank-Tabellenspalte ist als NOT NULL definert.
+Ein **Pflichtfeld** bezeichnet ein Feld, das ausgefüllt werden muss. Die entsprechende Datenbank-Tabellenspalte ist als NOT NULL definiert.
 
 In einem **eindeutigen** Feld müssen die Werte einer Spalte über alle Objekte einer Entität eindeutig sein. Die Datenbank-Tabellenspalte hat ein UNIQUE KEY constraint.
 
@@ -143,7 +143,7 @@ Das **Referenz-Feld** bezeichnet das Feld der Unterobjekt-Entität, das auf die 
 
 ## Beziehungen ##
 
-Beziehungen stellen n : m - Relationen zu anderen Entitäten dar. Im Gegensatz zu [Unterobjekten](#unterobjekte) muß die zugeordnete Entität kein Referenzfeld zur aktuellen Entität besitzen. Die Daten der n : m - Relation werden automatisch in einer internen Tabelle verwaltet. Die Beziehungs-Datenobjekte stehen als Liste in der Java-Klasse zur Verfügung.
+Beziehungen stellen n : m - Relationen zu anderen Entitäten dar. Im Gegensatz zu [Unterobjekten](#unterobjekte) muss die zugeordnete Entität kein Referenzfeld zur aktuellen Entität besitzen. Die Daten der n : m - Relation werden automatisch in einer internen Tabelle verwaltet. Die Beziehungs-Datenobjekte stehen als Liste in der Java-Klasse zur Verfügung.
 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_relation.png]]
 
@@ -192,15 +192,15 @@ Durch **Übernehmen** werden die Änderungen übernommen und der Dialog geschlos
 | bei Erstellung | Aufruf direkt nach Erzeugung der Entität. Die ID ist zu diesem Zeitpunkt `null`. Dient zum Initialisieren von Feldern.|
 | bei Veränderung | Aufruf bei Veränderung eines Formularfelds. Dient zum sofortigen Berechnen z.B einer Summe aus mehreren Feld-Werten.|
 | bei Statuswechsel | Aufruf vor und / oder nach einem Statusübergang.|
-| vor Einfügen | Aufruf vor 'INSERT' der Entität. Die ID ist zu diesem Zeitpunkt `null`. Wenn die Entiät eine automatische Nummer besitzt, ist diese nun bereits gesetzt.|
+| vor Einfügen | Aufruf vor 'INSERT' der Entität. Die ID ist zu diesem Zeitpunkt `null`. Wenn die Entität eine automatische Nummer besitzt, ist diese nun bereits gesetzt.|
 | nach Einfügen | Aufruf nach 'INSERT' der Entität. Die ID ist nun vorhanden.|
 | vor Speichern | Aufruf vor 'UPDATE' der Entität.|
 | nach Speichern | Aufruf nach 'UPDATE' der Entität.|
-| vor Löschen | Aufruf vor 'DELETE' der Entität. Die Entität existiert zu diesem Zeipunkt noch in der DB.|
+| vor Löschen | Aufruf vor 'DELETE' der Entität. Die Entität existiert zu diesem Zeitpunkt noch in der DB.|
 | nach Löschen | Aufruf nach 'DELETE' der Entität. Die Entität existiert nun nicht mehr in der DB.|
 | bei Benutzeraktion | Aufruf durch eine Formular-Aktion oder durch REST-Service.|
 
-Alle Ereignisse, die vor und nach einer Aktion ausgeführt werden, verwenden zusammen mit der eigentlichern Aktion die gleiche Transaktion. Das bedeutet, dass die Aktion durch eine Exception in der vor dem Ereignis aufgerufenen Callback-Funktion oder in der nach dem Ereignis aufgerufenen Callback-Funktion abgebrochen, d.h. rückgängig gemacht wird.
+Alle Ereignisse, die vor und nach einer Aktion ausgeführt werden, verwenden zusammen mit der eigentlichen Aktion die gleiche Transaktion. Das bedeutet, dass die Aktion durch eine Exception in der vor dem Ereignis aufgerufenen Callback-Funktion oder in der nach dem Ereignis aufgerufenen Callback-Funktion abgebrochen, d.h. rückgängig gemacht wird.
 
 
 ## Statusmodell ##
