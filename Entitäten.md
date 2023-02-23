@@ -96,7 +96,8 @@ In einem **eindeutigen** Feld müssen die Werte einer Spalte über alle Objekte 
 
 Für **indexierte** Felder wird ein Datenbank-Index für die Tabellenspalte erzeugt. Ein Index ermöglicht eine beschleunigte Suche.
 
-Feldinhalte, für deren Felder die **Volltextsuche** aktiviert ist, werden über die Volltextsuche gefunden.
+Feldinhalte, für deren Felder die **Volltextsuche** aktiviert ist, werden über die Volltextsuche gefunden.\
+(Diese Option steht nur zur Verfügung ein Volltextsuche-Server konfiguriert ist)
 
 **Berechnete** Felder stellen selbst keine Tabellenspalte dar, sondern werden über eine Berechnungsformel erzeugt. Eine Berechnungsformel ist ein SQL-Fragment, in dem Felder der Entität verwendet werden können.
 
