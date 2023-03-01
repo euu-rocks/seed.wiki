@@ -3,6 +3,7 @@
 * [Entität bearbeiten](#entität-bearbeiten)
 * [Felder](#felder)
 * [Feldgruppen](#feldgruppen)
+* [Feldeinschränkungen](#feldeinschränkungen)
 * [Unterobjekte](#unterobjekte)
 * [Beziehungen](#beziehungen)
 * [Funktionen](#funktionen)
@@ -129,6 +130,28 @@ Durch Feldgruppen können Felder zu logischen Einheiten zusammengefasst werden. 
 [[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_fieldgroup.png]]
 
 Der **Name** bezeichnet den eindeutigen Namen der Feldgruppe.
+
+## Feldeinschränkungen ##
+
+> ℹ️ : Feldeinschränkungen stehen nur zur Verfügung, wenn mind. ein Feld und mind. eine Rolle oder ein Statusmodell definiert wurde.
+
+Über Feldeinschränkungen können Einschränkungen der Sicht- und Bearbeitbarkeit von Feldern in Abhängigkeit eines Status und / oder der Rollen-Zugehörigkeit des Benutzers definiert werden. Statt einzelner Felder können auch Feldgruppen angegeben werden. In diesem Fall gilt die Einschränkung für alle Felder, die der entsprechenden Gruppe angehören.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_constraints.png]]
+
+Es muss ein **Feld** oder eine **Feldgruppe** angegeben werden. Die Auswahl eine Feldgruppe steht nur zur Verfügung, wenn mind. eine [Feldgruppe](#feldgruppen) angelegt werde.
+
+Der **Status** gibt an, bei welchem Status der Entität die Einschränkung wirksam sein soll. Diese Auswahl steht nur zur Verfügung, wenn ein [Statutsmodell](#statusmodell) für diese Entität definiert wurde.
+
+Die **Rolle** gibt an, für welche Benutzer-Rolle die Einschränkung gelten soll. Diese Auswahl steht nur zur Verfügung, wenn mind. eine [[Rolle|Rollen]] angelegt wurde. Auch die Kombination von Rolle und Status ist möglich.
+
+Der **Zugriff** definiert die Art der Einschränkung. Mögliche Optionen sind: nicht sichtbar, Lesen, Schreiben 
+
+Durch die Option **Pflichtfeld** kann festgelegt werden, dass ein Feld oder alle Felder einer Feldgruppe in einem bestimmten Zustand als Pflichtfeld interpretiert werden soll.
+
+[[https://raw.githubusercontent.com/euu-rocks/seed/main/src/main/wiki/entity/entity_constraints_example.png]]
+
+In diesem Beispiel haben Benutzer der Rolle "Testrole" nur lesenden Zugriff auf die Felder der Feldgruppe "Allgemein" im Status "20 Inaktiv".  
 
 ## Unterobjekte ##
 
